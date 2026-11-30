@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-11-28",
+  "atualizado": "2026-11-30",
   "links": {
     "whatsapp": "https://chat.whatsapp.com/CHeaeWX6i3b5tLQquJDWIB",
     "telegram": "https://t.me/radardohardware",
@@ -9,16 +9,16 @@
   },
   "ofertas": [
     {
-      "titulo": "Notebook Gamer Acer Nitro V16 – Core 7 240H, RTX 5060 8GB, 16GB, SSD 512GB, 16\" WUXGA 165Hz",
-      "categoria": "Notebooks",
-      "preco": 6756.64,
-      "preco_antigo": 10999.0,
-      "loja": "Acer (loja oficial na Amazon)",
-      "obs": "Vendido e entregue pela Acer Brasil. Vem com Linux.",
-      "imagem": "https://m.media-amazon.com/images/I/51B0zB2pkrL._AC_SL1000_.jpg",
-      "link": "https://link.amazon/B09MAL9IP",
+      "titulo": "Monitor Gamer LG UltraGear 32\" Full HD VA 144Hz 1ms (32G403B)",
+      "categoria": "Monitores",
+      "preco": 954.0,
+      "preco_antigo": 1199.0,
+      "loja": "Amazon",
+      "obs": "Vendido e entregue pela Amazon.",
+      "imagem": "https://m.media-amazon.com/images/I/61WeoY1rzUL._AC_SL1000_.jpg",
+      "link": "https://link.amazon/B00K1k022",
       "destaque": true,
-      "atalho": 27
+      "atalho": 30
     },
     {
       "titulo": "Monitor Gamer Dell 27\" Full HD 240Hz IPS 0,5ms (SE2726HG)",
@@ -46,31 +46,6 @@
       "atalho": 29
     },
     {
-      "titulo": "Processador AMD Ryzen 7 5800X3D – 8 núcleos/16 threads, 3D V-Cache, AM4",
-      "categoria": "Processadores",
-      "preco": 2235.2,
-      "preco_pix": 1899.99,
-      "preco_antigo": 3411.75,
-      "loja": "KaBuM!",
-      "obs": "Oferta válida enquanto durarem os estoques.",
-      "imagem": "https://images.kabum.com.br/produtos/fotos/1053828/processador-amd-ryzen-7-5800x3d-3-4ghz-8-core-cache-100mb-am4-100-100000651pof_1784051518_p.jpg",
-      "link": "https://tidd.ly/4fRmVdt",
-      "destaque": true,
-      "atalho": 25
-    },
-    {
-      "titulo": "Processador AMD Ryzen 5 5600XT – 6 núcleos/12 threads, até 4.7GHz, AM4",
-      "categoria": "Processadores",
-      "preco": 1023.52,
-      "preco_pix": 869.99,
-      "preco_antigo": 0,
-      "loja": "KaBuM!",
-      "obs": "Oferta válida enquanto durarem os estoques.",
-      "imagem": "https://images.kabum.com.br/produtos/fotos/937012/processador-amd-ryzen-5-5600xt-3-7ghz-4-7ghz-max-turbo-cache-32mb-6-nuleos-100-100001585box_1759847098_p.jpg",
-      "link": "https://www.awin1.com/cread.php?awinmid=17729&awinaffid=3161306&ued=https%3A%2F%2Fwww.kabum.com.br%2Fproduto%2F937012",
-      "destaque": true
-    },
-    {
       "titulo": "Controle DualSense Edição Limitada Gran Turismo – PS5 (pré-venda, envio a partir de 10/12)",
       "categoria": "Games",
       "preco": 599.0,
@@ -86,7 +61,7 @@
     {
       "titulo": "Monitor Gamer Samsung Odyssey OLED G5 27\" QHD 180Hz 0,03ms",
       "categoria": "Monitores",
-      "preco": 2510.09,
+      "preco": 2699.0,
       "preco_antigo": 2999.0,
       "loja": "Samsung (loja oficial)",
       "obs": "",
@@ -109,53 +84,15 @@
       "atalho": 9
     },
     {
-      "titulo": "Monitor Gamer Samsung Odyssey G5 32\" QHD 165Hz 1ms",
-      "categoria": "Monitores",
-      "preco": 1090.0,
-      "preco_antigo": 1699.0,
-      "loja": "Samsung (loja oficial)",
-      "obs": "",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_987462-MLA99509630578_112025-O.webp",
-      "link": "https://meli.la/1rr9jHr",
-      "destaque": true,
-      "atalho": 10
-    },
-    {
       "titulo": "Monitor Gamer LG UltraGear 34\" Curvo UltraWide QHD 160Hz 1ms (34G600A)",
       "categoria": "Monitores",
-      "preco": 1799.0,
+      "preco": 1709.0,
       "preco_antigo": 2515.49,
       "loja": "LG (loja oficial)",
       "obs": "",
       "imagem": "https://http2.mlstatic.com/D_NQ_NP_714205-MLA120725726433_112026-O.webp",
       "link": "https://meli.la/1RBPEV7",
       "destaque": true
-    },
-    {
-      "titulo": "Samsung Galaxy A57 5G 128GB Cinza + Galaxy Watch9 BT 44mm Grafite",
-      "categoria": "Celulares",
-      "preco": 2847.99,
-      "preco_pix": 2563.19,
-      "preco_antigo": 2998.0,
-      "loja": "Samsung (loja oficial)",
-      "obs": "",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_901468-MLA122312329281_112026-O.webp",
-      "link": "https://meli.la/2rn3C7p",
-      "destaque": true,
-      "atalho": 23
-    },
-    {
-      "titulo": "Memória RAM Corsair Vengeance LPX 16GB DDR4 3000MHz CL16",
-      "categoria": "Memórias",
-      "preco": 1529.4,
-      "preco_pix": 889.99,
-      "preco_antigo": 0,
-      "loja": "KaBuM!",
-      "obs": "Cupom DRAMOFF11 (ative na página do produto) · R$ 889,99 no Pix com o cupom. Oferta válida enquanto durarem os estoques. Sujeito a disponibilidade do lote de cupons.",
-      "imagem": "https://images.kabum.com.br/produtos/fotos/110765/memoria-corsair-vengeance-lpx-16gb-3000mhz-ddr4-c16-black-cmk16gx4m1d3000c16_1589901966_p.jpg",
-      "link": "https://tidd.ly/4jiAELm",
-      "destaque": true,
-      "atalho": 24
     },
     {
       "titulo": "GTA V – PS5 (mídia física)",
@@ -244,7 +181,7 @@
       "titulo": "Câmbio Logitech G Driving Force Shifter (G29/G920/G923)",
       "categoria": "Periféricos",
       "preco": 279.9,
-      "preco_pix": 251.91,
+      "preco_pix": 260.91,
       "preco_antigo": 399.9,
       "loja": "Logitech G (loja oficial)",
       "obs": "",
@@ -256,7 +193,7 @@
       "titulo": "Controle GameSir T4 Nova Lite sem fio (PC, Switch, Android, iOS) – Hall Effect",
       "categoria": "Periféricos",
       "preco": 168.78,
-      "preco_pix": 156.97,
+      "preco_pix": 135.02,
       "preco_antigo": 299.0,
       "loja": "GameSir (loja oficial)",
       "obs": "",
@@ -290,30 +227,16 @@
       "atalho": 14
     },
     {
-      "titulo": "Mouse sem fio Logitech MX Master 3S – Grafite",
-      "categoria": "Periféricos",
-      "preco": 409.9,
-      "preco_antigo": 599.9,
-      "loja": "Logitech (loja oficial)",
-      "obs": "",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_662169-MLA117742964682_102026-O.webp",
-      "link": "https://meli.la/24UtXUX",
-      "destaque": false,
-      "atalho": 11,
-      "preco_pix": 368.91
-    },
-    {
       "titulo": "Headset Gamer Razer BlackShark V2 X 7.1",
       "categoria": "Periféricos",
-      "preco": 285.0,
+      "preco": 307.57,
       "preco_antigo": 399.99,
       "loja": "Razer (loja oficial)",
       "obs": "",
       "imagem": "https://http2.mlstatic.com/D_NQ_NP_922242-MLA113387911608_072026-O.webp",
       "link": "https://meli.la/11Ke5a9",
       "destaque": false,
-      "atalho": 12,
-      "preco_pix": 279.99
+      "atalho": 12
     },
     {
       "titulo": "Notebook Gamer ASUS TUF A16 – Ryzen 7, RTX 4050, 16GB, SSD 512GB, 16\" 144Hz, Windows 11",
