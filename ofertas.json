@@ -9,6 +9,32 @@
   },
   "ofertas": [
     {
+      "titulo": "Jogo Metroid Prime 4: Beyond – Nintendo Switch 2 Edition",
+      "categoria": "Games",
+      "preco": 353.3,
+      "preco_pix": 211.98,
+      "preco_antigo": 369.9,
+      "loja": "KaBuM!",
+      "obs": "Cupom PEGAAGORA (40% OFF, ative na página do produto). Oferta válida enquanto durarem os estoques. Sujeito a disponibilidade do lote de cupons.",
+      "imagem": "https://images.kabum.com.br/produtos/fotos/953949/jogo-metroid-prime-4-beyond-nintendo-switch-2-edition-nt000063nsw_1762861543_gg.jpg",
+      "link": "https://tidd.ly/3X8SSYA",
+      "destaque": true,
+      "atalho": 33
+    },
+    {
+      "titulo": "Jogo Metroid Prime 4: Beyond – Nintendo Switch",
+      "categoria": "Games",
+      "preco": 268.77,
+      "preco_pix": 161.26,
+      "preco_antigo": 341.65,
+      "loja": "KaBuM!",
+      "obs": "Cupom PEGAAGORA (40% OFF, ative na página do produto). Oferta válida enquanto durarem os estoques. Sujeito a disponibilidade do lote de cupons.",
+      "imagem": "https://images.kabum.com.br/produtos/fotos/952752/jogo-metroid-prime-4-beyond-para-nintendo-switch-nt000062nsw_1762860486_gg.jpg",
+      "link": "https://tidd.ly/49s9YmQ",
+      "destaque": true,
+      "atalho": 32
+    },
+    {
       "titulo": "Samsung Galaxy S25 5G 256GB 12GB RAM – Prata",
       "categoria": "Celulares",
       "preco": 3499.0,
