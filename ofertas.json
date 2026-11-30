@@ -9,6 +9,19 @@
   },
   "ofertas": [
     {
+      "titulo": "Samsung Galaxy S25 5G 256GB 12GB RAM – Prata",
+      "categoria": "Celulares",
+      "preco": 3499.0,
+      "preco_antigo": 0,
+      "loja": "Amazon",
+      "obs": "Preço com o cupom SAMSUNG200 (R$ 200 OFF, resgate na página do produto). Vendido e entregue pela Amazon.",
+      "imagem": "https://m.media-amazon.com/images/I/61ypIBTp6vL._AC_SL1000_.jpg",
+      "link": "https://www.amazon.com.br/dp/B0DSXX6XB3?tag=radardohard04-20",
+      "destaque": true,
+      "preco_pix": 3299.0,
+      "atalho": 31
+    },
+    {
       "titulo": "Monitor Gamer LG UltraGear 32\" Full HD VA 144Hz 1ms (32G403B)",
       "categoria": "Monitores",
       "preco": 954.0,
@@ -128,18 +141,6 @@
       "link": "https://meli.la/13pgrwy",
       "destaque": false,
       "preco_pix": 3998.7
-    },
-    {
-      "titulo": "Samsung Galaxy S25 5G 256GB 12GB RAM",
-      "categoria": "Celulares",
-      "preco": 3888.0,
-      "preco_antigo": 5999.0,
-      "loja": "Samsung (loja oficial)",
-      "obs": "",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_829029-MLA121816578585_112026-O.webp",
-      "link": "https://meli.la/1T4m7Vv",
-      "destaque": false,
-      "preco_pix": 3499.2
     },
     {
       "titulo": "Notebook Gamer Asus TUF – Core 5 210H, RTX 3050, 16GB, SSD 512GB, 144Hz",
