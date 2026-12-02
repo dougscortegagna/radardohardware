@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-12-02",
+  "atualizado": "2026-12-02 16",
   "links": {
     "whatsapp": "https://chat.whatsapp.com/CHeaeWX6i3b5tLQquJDWIB",
     "telegram": "https://t.me/radardohardware",
@@ -8,6 +8,19 @@
     "x": "https://x.com/radardohardware"
   },
   "ofertas": [
+    {
+      "titulo": "Notebook Gamer Asus TUF Gaming F16 – Core 5, RTX 3050, 8GB, SSD 512GB, 16\"",
+      "categoria": "Notebooks",
+      "preco": 4648.0,
+      "preco_pix": 4398.0,
+      "preco_antigo": 5099.0,
+      "loja": "Asus (loja oficial)",
+      "obs": "Preço com o cupom TECHMELI (R$ 250 OFF acima de R$ 2.299, ativa na página; válido só hoje, 02/12). Sem o cupom: R$ 4.648 em 10x sem juros. Vem com Linux.",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_2X_738890-MLB119173469898_112026-O.webp",
+      "link": "https://meli.la/29VgMbi",
+      "destaque": true,
+      "atalho": 36
+    },
     {
       "titulo": "Notebook Gamer Lenovo LOQ – Core i5-13450HX, RTX 3050 6GB, 8GB, SSD 512GB, 15,6\" 144Hz",
       "categoria": "Notebooks",
