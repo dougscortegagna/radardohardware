@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-12-01",
+  "atualizado": "2026-12-02",
   "links": {
     "whatsapp": "https://chat.whatsapp.com/CHeaeWX6i3b5tLQquJDWIB",
     "telegram": "https://t.me/radardohardware",
@@ -8,6 +8,32 @@
     "x": "https://x.com/radardohardware"
   },
   "ofertas": [
+    {
+      "titulo": "Notebook Gamer Lenovo LOQ – Core i5-13450HX, RTX 3050 6GB, 8GB, SSD 512GB, 15,6\" 144Hz",
+      "categoria": "Notebooks",
+      "preco": 4589.11,
+      "preco_pix": 4089.11,
+      "preco_antigo": 6199.0,
+      "loja": "Lenovo (loja oficial na Amazon)",
+      "obs": "Preço com o cupom 25IMPERDIVEL (exclusivo Prime, resgate na página; desconto máx. R$ 500). Vem com Linux.",
+      "imagem": "https://m.media-amazon.com/images/I/81bU3fbzdzL._AC_SL1000_.jpg",
+      "link": "https://link.amazon/B0hGR1HUA",
+      "destaque": true,
+      "atalho": 34
+    },
+    {
+      "titulo": "Notebook ASUS Vivobook 16 – Core i7-1355U, 8GB, SSD 512GB, 16\" FHD",
+      "categoria": "Notebooks",
+      "preco": 3846.26,
+      "preco_pix": 3346.26,
+      "preco_antigo": 4899.0,
+      "loja": "Amazon",
+      "obs": "Preço com o cupom 25IMPERDIVEL (exclusivo Prime, resgate na página; desconto máx. R$ 500). Vem com Linux. Vendido e entregue pela Amazon.",
+      "imagem": "https://m.media-amazon.com/images/I/51Q+iWdfUkL._AC_SL1000_.jpg",
+      "link": "https://www.amazon.com.br/dp/B0DJHH51X9?tag=radardohard04-20",
+      "destaque": true,
+      "atalho": 35
+    },
     {
       "titulo": "Samsung Galaxy S25 5G 256GB 12GB RAM – Prata",
       "categoria": "Celulares",
@@ -132,18 +158,6 @@
       "preco_pix": 3998.7
     },
     {
-      "titulo": "Câmbio Logitech G Driving Force Shifter (G29/G920/G923)",
-      "categoria": "Periféricos",
-      "preco": 279.9,
-      "preco_pix": 293.22,
-      "preco_antigo": 399.9,
-      "loja": "Logitech G (loja oficial)",
-      "obs": "",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_686796-MLA99460829646_112025-O.webp",
-      "link": "https://meli.la/2NSqJrS",
-      "destaque": false
-    },
-    {
       "titulo": "Controle GameSir T4 Nova Lite sem fio (PC, Switch, Android, iOS) – Hall Effect",
       "categoria": "Periféricos",
       "preco": 199.0,
@@ -177,7 +191,8 @@
       "imagem": "https://http2.mlstatic.com/D_NQ_NP_922242-MLA113387911608_072026-O.webp",
       "link": "https://meli.la/11Ke5a9",
       "destaque": false,
-      "atalho": 12
+      "atalho": 12,
+      "preco_pix": 279.3
     }
   ],
   "grupos": []
