@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-12-02 16",
+  "atualizado": "2026-12-02 17",
   "links": {
     "whatsapp": "https://chat.whatsapp.com/CHeaeWX6i3b5tLQquJDWIB",
     "telegram": "https://t.me/radardohardware",
@@ -8,6 +8,18 @@
     "x": "https://x.com/radardohardware"
   },
   "ofertas": [
+    {
+      "titulo": "Fone Samsung Galaxy Buds Core sem fio – Cancelamento de ruído (ANC), Galaxy AI – Preto",
+      "categoria": "Áudio",
+      "preco": 173.4,
+      "preco_antigo": 399.0,
+      "loja": "Amazon",
+      "obs": "Vendido e entregue pela Amazon. Primeira compra na Amazon: cupom CHEGUEI20 dá mais R$ 20 OFF.",
+      "imagem": "https://m.media-amazon.com/images/I/31zLQOfTQ2L._AC_SL1000_.jpg",
+      "link": "https://link.amazon/B0bdUdEsg",
+      "destaque": true,
+      "atalho": 16
+    },
     {
       "titulo": "Notebook Gamer Asus TUF Gaming F16 – Core 5, RTX 3050, 8GB, SSD 512GB, 16\"",
       "categoria": "Notebooks",
