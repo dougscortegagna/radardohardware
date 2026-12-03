@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-12-02 17",
+  "atualizado": "2026-12-03 10",
   "links": {
     "whatsapp": "https://chat.whatsapp.com/CHeaeWX6i3b5tLQquJDWIB",
     "telegram": "https://t.me/radardohardware",
@@ -9,42 +9,17 @@
   },
   "ofertas": [
     {
-      "titulo": "Fone Samsung Galaxy Buds Core sem fio – Cancelamento de ruído (ANC), Galaxy AI – Preto",
-      "categoria": "Áudio",
-      "preco": 173.4,
-      "preco_antigo": 399.0,
-      "loja": "Amazon",
-      "obs": "Vendido e entregue pela Amazon. Primeira compra na Amazon: cupom CHEGUEI20 dá mais R$ 20 OFF.",
-      "imagem": "https://m.media-amazon.com/images/I/31zLQOfTQ2L._AC_SL1000_.jpg",
-      "link": "https://link.amazon/B0bdUdEsg",
-      "destaque": true,
-      "atalho": 16
-    },
-    {
       "titulo": "Notebook Gamer Asus TUF Gaming F16 – Core 5, RTX 3050, 8GB, SSD 512GB, 16\"",
       "categoria": "Notebooks",
       "preco": 4648.0,
-      "preco_pix": 4398.0,
+      "preco_pix": 4499.0,
       "preco_antigo": 5099.0,
       "loja": "Asus (loja oficial)",
-      "obs": "Preço com o cupom TECHMELI (R$ 250 OFF acima de R$ 2.299, ativa na página; válido só hoje, 02/12). Sem o cupom: R$ 4.648 em 10x sem juros. Vem com Linux.",
+      "obs": "Preço com o cupom que aparece na página do produto. Sem o cupom: R$ 4.648 em 10x sem juros. Vem com Linux.",
       "imagem": "https://http2.mlstatic.com/D_NQ_NP_2X_738890-MLB119173469898_112026-O.webp",
       "link": "https://meli.la/29VgMbi",
       "destaque": true,
       "atalho": 36
-    },
-    {
-      "titulo": "Notebook Gamer Lenovo LOQ – Core i5-13450HX, RTX 3050 6GB, 8GB, SSD 512GB, 15,6\" 144Hz",
-      "categoria": "Notebooks",
-      "preco": 4589.11,
-      "preco_pix": 4089.11,
-      "preco_antigo": 6199.0,
-      "loja": "Lenovo (loja oficial na Amazon)",
-      "obs": "Preço com o cupom 25IMPERDIVEL (exclusivo Prime, resgate na página; desconto máx. R$ 500). Vem com Linux.",
-      "imagem": "https://m.media-amazon.com/images/I/81bU3fbzdzL._AC_SL1000_.jpg",
-      "link": "https://link.amazon/B0hGR1HUA",
-      "destaque": true,
-      "atalho": 34
     },
     {
       "titulo": "Notebook ASUS Vivobook 16 – Core i7-1355U, 8GB, SSD 512GB, 16\" FHD",
@@ -71,18 +46,6 @@
       "destaque": true,
       "preco_pix": 3299.0,
       "atalho": 31
-    },
-    {
-      "titulo": "Monitor Gamer LG UltraGear 32\" Full HD VA 144Hz 1ms (32G403B)",
-      "categoria": "Monitores",
-      "preco": 1015.55,
-      "preco_antigo": 1199.0,
-      "loja": "Amazon",
-      "obs": "Vendido e entregue pela Amazon.",
-      "imagem": "https://m.media-amazon.com/images/I/61WeoY1rzUL._AC_SL1000_.jpg",
-      "link": "https://link.amazon/B00K1k022",
-      "destaque": true,
-      "atalho": 30
     },
     {
       "titulo": "Monitor Gamer Dell 27\" Full HD 240Hz IPS 0,5ms (SE2726HG)",
@@ -125,7 +88,7 @@
     {
       "titulo": "Monitor Gamer Samsung Odyssey OLED G5 27\" QHD 180Hz 0,03ms",
       "categoria": "Monitores",
-      "preco": 2899.0,
+      "preco": 2949.0,
       "preco_antigo": 3222.0,
       "loja": "Samsung (loja oficial)",
       "obs": "",
@@ -185,7 +148,7 @@
     {
       "titulo": "Controle GameSir T4 Nova Lite sem fio (PC, Switch, Android, iOS) – Hall Effect",
       "categoria": "Periféricos",
-      "preco": 199.0,
+      "preco": 192.0,
       "preco_antigo": 299.0,
       "loja": "GameSir (loja oficial)",
       "obs": "",
@@ -197,14 +160,14 @@
     {
       "titulo": "Volante Logitech G920 Driving Force (Xbox e PC)",
       "categoria": "Games",
-      "preco": 1599.0,
-      "preco_antigo": 1999.9,
+      "preco": 1629.0,
+      "preco_antigo": 1999.0,
       "loja": "Logitech G (loja oficial)",
       "obs": "",
       "imagem": "https://http2.mlstatic.com/D_NQ_NP_686690-MLA99522251226_122025-O.webp",
       "link": "https://meli.la/2onAAAd",
       "destaque": false,
-      "preco_pix": 1619.0
+      "preco_pix": 1466.0
     },
     {
       "titulo": "Headset Gamer Razer BlackShark V2 X 7.1",
