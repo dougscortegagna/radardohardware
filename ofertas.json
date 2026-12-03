@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-12-03 10",
+  "atualizado": "2026-12-03 11",
   "links": {
     "whatsapp": "https://chat.whatsapp.com/CHeaeWX6i3b5tLQquJDWIB",
     "telegram": "https://t.me/radardohardware",
@@ -8,6 +8,84 @@
     "x": "https://x.com/radardohardware"
   },
   "ofertas": [
+    {
+      "titulo": "Processador AMD Ryzen 7 7700X3D, 8 núcleos, 16 threads, AM5",
+      "categoria": "Processadores",
+      "preco": 1834.99,
+      "preco_pix": 1651.49,
+      "preco_antigo": 2444.43,
+      "loja": "KaBuM!",
+      "obs": "Preço no Pix com o cupom FARMOU (10% OFF), que ativa na página do produto. Oferta válida enquanto durarem os estoques. Sujeito a disponibilidade do lote de cupons.",
+      "imagem": "https://images.kabum.com.br/produtos/fotos/1074661/processador-amd-ryzen-7-7700x3d-4-0ghz-4-5ghz-max-turbo-cache-104mb-8-nucleos-16-threads-am5-com-video-integrado-100-100002235wof_1794250817_gg.jpg",
+      "link": "https://tidd.ly/4tykCBI",
+      "destaque": true,
+      "atalho": 39
+    },
+    {
+      "titulo": "Monitor Gamer ASUS TUF 27\" QHD 255Hz 0,3ms Fast IPS (VG27AQME5F)",
+      "categoria": "Monitores",
+      "preco": 1399.99,
+      "preco_pix": 1259.99,
+      "preco_antigo": 1888.88,
+      "loja": "KaBuM!",
+      "obs": "Preço no Pix com o cupom NINJA10 (10% OFF), que ativa na página do produto. Oferta válida enquanto durarem os estoques. Sujeito a disponibilidade do lote de cupons.",
+      "imagem": "https://images.kabum.com.br/produtos/fotos/1017203/monitor-gamer-asus-tuf-27-qhd-255hz-0-3ms-fast-ips-g-sync-comp-freesync-premium-hdr10-som-integrado-vg27aqme5f_1789393722_gg.jpg",
+      "link": "https://tidd.ly/3Vum7UZ",
+      "destaque": true,
+      "atalho": 40
+    },
+    {
+      "titulo": "Monitor Gamer ASUS ROG Strix 27\" QHD 220Hz 0,3ms Fast IPS (XG27ACSR)",
+      "categoria": "Monitores",
+      "preco": 1499.99,
+      "preco_pix": 1349.99,
+      "preco_antigo": 2352.93,
+      "loja": "KaBuM!",
+      "obs": "Preço no Pix com o cupom NINJA10 (10% OFF), que ativa na página do produto. Oferta válida enquanto durarem os estoques. Sujeito a disponibilidade do lote de cupons.",
+      "imagem": "https://images.kabum.com.br/produtos/fotos/1017204/monitor-gamer-asus-rog-strix-27-qhd-220hz-0-3ms-fast-ips-vrr-g-sync-freesync-hdr-400-altura-ajustavel-xg27acsr_1788965322_gg.jpg",
+      "link": "https://tidd.ly/48Rr5OV",
+      "destaque": true,
+      "atalho": 41
+    },
+    {
+      "titulo": "Notebook Lenovo Yoga Slim 7i – Core Ultra 5, 16GB, SSD 512GB, 14\" OLED",
+      "categoria": "Notebooks",
+      "preco": 6999.0,
+      "preco_pix": 5949.15,
+      "preco_antigo": 10390.02,
+      "loja": "KaBuM!",
+      "obs": "Preço no Pix com o cupom YOGA15 (15% OFF), que ativa na página do produto. Oferta válida enquanto durarem os estoques. Sujeito a disponibilidade do lote de cupons.",
+      "imagem": "https://images.kabum.com.br/produtos/fotos/657464/notebook-lenovo-yoga-slim-7-14imh9-intel-core-i5-ultra-16gb-ram-ssd-512gb-14-wuxga-placa-de-video-integrada-hdr-500-windows-11-home-cinza-83gm0003br_1793811661_gg.jpg",
+      "link": "https://tidd.ly/4B2xdjk",
+      "destaque": true,
+      "atalho": 42
+    },
+    {
+      "titulo": "MacBook Neo Apple 13\" – Chip A18 Pro, 256GB",
+      "categoria": "Notebooks",
+      "preco": 6299.99,
+      "preco_pix": 5984.99,
+      "preco_antigo": 8332.22,
+      "loja": "KaBuM!",
+      "obs": "Preço no Pix com o cupom MAC5OFF (5% OFF), que ativa na página do produto. Oferta válida enquanto durarem os estoques. Sujeito a disponibilidade do lote de cupons.",
+      "imagem": "https://images.kabum.com.br/produtos/fotos/1015057/macbook-neo-apple-13-chip-a18-pro-cpu-de-6-nucleos-gpu-de-5-nucleos-256gb-prateado-mhfa4bz-a_1774873804_gg.jpg",
+      "link": "https://tidd.ly/4Aq2MDO",
+      "destaque": true,
+      "atalho": 43
+    },
+    {
+      "titulo": "MacBook Air Apple 13\" – Chip M5, 512GB",
+      "categoria": "Notebooks",
+      "preco": 11299.99,
+      "preco_pix": 10734.99,
+      "preco_antigo": 12420.0,
+      "loja": "KaBuM!",
+      "obs": "Preço no Pix com o cupom MAC5OFF (5% OFF), que ativa na página do produto. Oferta válida enquanto durarem os estoques. Sujeito a disponibilidade do lote de cupons.",
+      "imagem": "https://images.kabum.com.br/produtos/fotos/1014716/macbook-air-apple-13-chip-m5-cpu-de-10-nucleos-gpu-de-8-nucleos-neural-engine-de-16-nucleos-512gb-estelar-mdha4bz-a_1772803146_gg.jpg",
+      "link": "https://tidd.ly/4fGItcQ",
+      "destaque": true,
+      "atalho": 44
+    },
     {
       "titulo": "Monitor Gamer Samsung Odyssey G5 32\" Curvo QHD 165Hz 1ms",
       "categoria": "Monitores",
