@@ -9,6 +9,45 @@
   },
   "ofertas": [
     {
+      "titulo": "Monitor Gamer Samsung Odyssey G5 32\" Curvo QHD 165Hz 1ms",
+      "categoria": "Monitores",
+      "preco": 1052.99,
+      "preco_pix": 902.99,
+      "preco_antigo": 2299.0,
+      "loja": "Turum (loja oficial)",
+      "obs": "Preço no Pix com o cupom CASAMELI (10% OFF acima de R$ 199, limite R$ 150; vence 03/12).",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_938567-MLB89730203613_082025-O.webp",
+      "link": "https://meli.la/1oSVQCy",
+      "destaque": true,
+      "atalho": 10
+    },
+    {
+      "titulo": "Samsung Galaxy S26 FE 5G 128GB 8GB RAM – Grafite",
+      "categoria": "Celulares",
+      "preco": 3198.57,
+      "preco_pix": 2998.57,
+      "preco_antigo": 0,
+      "loja": "Amazon",
+      "obs": "Preço com o cupom SAMSUNG200 (R$ 200 OFF, resgate na página). Vendido e entregue pela Amazon.",
+      "imagem": "https://m.media-amazon.com/images/I/51-F32cCWIL._AC_SL1500_.jpg",
+      "link": "https://www.amazon.com.br/dp/B0HJ9XLZG5?tag=radardohard04-20",
+      "destaque": true,
+      "atalho": 37
+    },
+    {
+      "titulo": "Monitor Gamer Philips Evnia 27\" Full HD IPS 144Hz 0,5ms (27M2N3200NF)",
+      "categoria": "Monitores",
+      "preco": 568.98,
+      "preco_pix": 512.08,
+      "preco_antigo": 1090.0,
+      "loja": "M10INSHOP1 (MercadoLíder Platinum)",
+      "obs": "Preço no Pix com o cupom CASAMELI (10% OFF acima de R$ 199; vence 03/12).",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_997395-MLA114299889989_072026-O.webp",
+      "link": "https://meli.la/2D1zMur",
+      "destaque": true,
+      "atalho": 38
+    },
+    {
       "titulo": "Notebook Gamer Asus TUF Gaming F16 – Core 5, RTX 3050, 8GB, SSD 512GB, 16\"",
       "categoria": "Notebooks",
       "preco": 4648.0,
