@@ -9,6 +9,58 @@
   },
   "ofertas": [
     {
+      "titulo": "iPhone 18 Pro Apple 1TB – Chip A20 Pro, Tela 6,3\" Super Retina XDR, Preto",
+      "categoria": "Celulares",
+      "preco": 13999.99,
+      "preco_pix": 12999.99,
+      "preco_antigo": 18332.22,
+      "loja": "KaBuM!",
+      "obs": "Preço no Pix com o cupom MORDIDA1000 (R$ 1.000 OFF), que ativa na página do produto. Oferta válida enquanto durarem os estoques. Sujeito a disponibilidade do lote de cupons.",
+      "imagem": "https://images.kabum.com.br/produtos/fotos/1072449/iphone-18-pro-apple-1tb-camera-de-48mp-a20-pro-tela-6-3-super-retina-xdr-preto_1789065747_gg.jpg",
+      "link": "https://tidd.ly/4AsmGhw",
+      "destaque": true,
+      "atalho": 46
+    },
+    {
+      "titulo": "iPhone 18 Pro Max Apple 1TB – Chip A20 Pro, Tela 6,9\" Super Retina XDR, Preto",
+      "categoria": "Celulares",
+      "preco": 14799.99,
+      "preco_pix": 13799.99,
+      "preco_antigo": 19443.33,
+      "loja": "KaBuM!",
+      "obs": "Preço no Pix com o cupom MORDIDA1000 (R$ 1.000 OFF), que ativa na página do produto. Oferta válida enquanto durarem os estoques. Sujeito a disponibilidade do lote de cupons.",
+      "imagem": "https://images.kabum.com.br/produtos/fotos/1072465/iphone-18-pro-max-apple-1tb-camera-de-48mp-a20-pro-tela-6-9-super-retina-xdr-preto_1789072375_gg.jpg",
+      "link": "https://tidd.ly/4jom2Kw",
+      "destaque": true,
+      "atalho": 47
+    },
+    {
+      "titulo": "Caixa de Som JBL Flip 7 35W RMS, IP68, Auracast, Branca",
+      "categoria": "Áudio",
+      "preco": 669.9,
+      "preco_pix": 602.91,
+      "preco_antigo": 1111.1,
+      "loja": "KaBuM!",
+      "obs": "Preço no Pix com o cupom MODOFERIAS (10% OFF), que ativa na página do produto. Oferta válida enquanto durarem os estoques. Sujeito a disponibilidade do lote de cupons.",
+      "imagem": "https://images.kabum.com.br/produtos/fotos/876267/caixa-de-som-bluetooth-portatil-flip-7-jbl-branca-28913862_1753988924_gg.jpg",
+      "link": "https://tidd.ly/3XIKpeI",
+      "destaque": false,
+      "atalho": 48
+    },
+    {
+      "titulo": "Caixa de Som JBL Clip 5 Bluetooth, IP67, Preta",
+      "categoria": "Áudio",
+      "preco": 369.9,
+      "preco_pix": 332.91,
+      "preco_antigo": 519.99,
+      "loja": "KaBuM!",
+      "obs": "Preço no Pix com o cupom MODOFERIAS (10% OFF), que ativa na página do produto. Oferta válida enquanto durarem os estoques. Sujeito a disponibilidade do lote de cupons.",
+      "imagem": "https://images.kabum.com.br/produtos/fotos/587797/caixa-de-som-portatil-jbl-clip5-bluetooth-ip67-preto-jblclip5_1732533510_gg.jpg",
+      "link": "https://tidd.ly/3XId8QP",
+      "destaque": false,
+      "atalho": 49
+    },
+    {
       "titulo": "Processador AMD Ryzen 7 7700X3D, 8 núcleos, 16 threads, AM5",
       "categoria": "Processadores",
       "preco": 1834.99,
