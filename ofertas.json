@@ -9,6 +9,19 @@
   },
   "ofertas": [
     {
+      "titulo": "iPad Air Apple 13\" 1TB – Chip M3, Wi-Fi + Cellular, Estelar",
+      "categoria": "Tablets",
+      "preco": 8999.99,
+      "preco_pix": 8099.99,
+      "preco_antigo": 18743.33,
+      "loja": "KaBuM!",
+      "obs": "Menor preço que já vimos. Preço no Pix com o cupom AIPAD10 (10% OFF), que ativa na página do produto. A versão só Wi-Fi sai pelo mesmo preço. Oferta válida enquanto durarem os estoques. Sujeito a disponibilidade do lote de cupons.",
+      "imagem": "https://images.kabum.com.br/produtos/fotos/726611/ipad-air-apple-13-1-tb-chip-m3-wi-fi-cellular-camera-traseira-12mp-estelar-mcjg4bz-a_1742297123_gg.jpg",
+      "link": "https://tidd.ly/4kTr7gs",
+      "destaque": true,
+      "atalho": 50
+    },
+    {
       "titulo": "iPhone 18 Pro Apple 1TB – Chip A20 Pro, Tela 6,3\" Super Retina XDR, Preto",
       "categoria": "Celulares",
       "preco": 13999.99,
