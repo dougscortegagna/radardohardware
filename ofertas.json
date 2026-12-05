@@ -9,6 +9,19 @@
   },
   "ofertas": [
     {
+      "titulo": "Fone de Ouvido soundcore P30i Anker – ANC, Bluetooth 5.4, 45h, IP54",
+      "categoria": "Áudio",
+      "preco": 189.0,
+      "preco_pix": 179.55,
+      "preco_antigo": 369.0,
+      "loja": "Amazon (vendido pela AnkerDirect)",
+      "obs": "Preço no Pix. Vendido pela loja oficial da Anker na Amazon.",
+      "imagem": "https://m.media-amazon.com/images/I/51sd+DRfpXL._AC_SL1500_.jpg",
+      "link": "https://link.amazon/B09957OEH",
+      "destaque": false,
+      "atalho": 51
+    },
+    {
       "titulo": "iPad Air Apple 13\" 1TB – Chip M3, Wi-Fi + Cellular, Estelar",
       "categoria": "Tablets",
       "preco": 8999.99,
