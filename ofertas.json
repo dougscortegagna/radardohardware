@@ -9,6 +9,32 @@
   },
   "ofertas": [
     {
+      "titulo": "Processador Intel Core Ultra 5 225F – 10 núcleos, até 4.9GHz, LGA 1851",
+      "categoria": "Processadores",
+      "preco": 588.24,
+      "preco_pix": 499.99,
+      "preco_antigo": 1370.9,
+      "loja": "Terabyte",
+      "obs": "Preço à vista no Pix. Oferta válida enquanto durarem os estoques.",
+      "imagem": "https://img.terabyteshop.com.br/produto/m/processador-intel-core-ultra-5-225f-33-ghz-49ghz-turbo-serie-2-10-cores-10-threads-lga-1851-bx80768225f_229860.jpg",
+      "link": "https://www.terabyteshop.com.br/produto/34633/processador-intel-core-ultra-5-225f-33-ghz-49ghz-turbo-serie-2-10-cores-10-threads-lga-1851-bx80768225f?p=244445&pl=114439",
+      "destaque": true,
+      "atalho": 52
+    },
+    {
+      "titulo": "Fonte be quiet! System Power 11 M 850W 80 Plus Gold, ATX 3.1, Full Modular",
+      "categoria": "Fontes",
+      "preco": 564.72,
+      "preco_pix": 479.99,
+      "preco_antigo": 959.99,
+      "loja": "Terabyte",
+      "obs": "Preço à vista no Pix. Oferta válida enquanto durarem os estoques.",
+      "imagem": "https://img.terabyteshop.com.br/produto/m/fonte-be-quiet-system-power-11-m-850w-80-plus-gold-atx-31-pfc-ativo-preto-bp914br_273123.jpg",
+      "link": "https://www.terabyteshop.com.br/produto/42379/fonte-be-quiet-system-power-11-m-850w-80-plus-gold-atx-31-pfc-ativo-preto-bp914br?p=244445&pl=114440",
+      "destaque": true,
+      "atalho": 53
+    },
+    {
       "titulo": "Fone de Ouvido soundcore P30i Anker – ANC, Bluetooth 5.4, 45h, IP54",
       "categoria": "Áudio",
       "preco": 189.0,
