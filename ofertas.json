@@ -87,23 +87,10 @@
       "atalho": 49
     },
     {
-      "titulo": "Processador AMD Ryzen 7 7700X3D, 8 núcleos, 16 threads, AM5",
-      "categoria": "Processadores",
-      "preco": 1834.99,
-      "preco_pix": 1651.49,
-      "preco_antigo": 2444.43,
-      "loja": "KaBuM!",
-      "obs": "Preço no Pix com o cupom FARMOU (10% OFF), que ativa na página do produto. Oferta válida enquanto durarem os estoques. Sujeito a disponibilidade do lote de cupons.",
-      "imagem": "https://images.kabum.com.br/produtos/fotos/1074661/processador-amd-ryzen-7-7700x3d-4-0ghz-4-5ghz-max-turbo-cache-104mb-8-nucleos-16-threads-am5-com-video-integrado-100-100002235wof_1794250817_gg.jpg",
-      "link": "https://tidd.ly/4tykCBI",
-      "destaque": true,
-      "atalho": 39
-    },
-    {
       "titulo": "Monitor Gamer ASUS TUF 27\" QHD 255Hz 0,3ms Fast IPS (VG27AQME5F)",
       "categoria": "Monitores",
-      "preco": 1399.99,
-      "preco_pix": 1259.99,
+      "preco": 1299.99,
+      "preco_pix": 1169.99,
       "preco_antigo": 1888.88,
       "loja": "KaBuM!",
       "obs": "Preço no Pix com o cupom NINJA10 (10% OFF), que ativa na página do produto. Oferta válida enquanto durarem os estoques. Sujeito a disponibilidade do lote de cupons.",
@@ -139,32 +126,6 @@
       "atalho": 42
     },
     {
-      "titulo": "MacBook Neo Apple 13\" – Chip A18 Pro, 256GB",
-      "categoria": "Notebooks",
-      "preco": 6299.99,
-      "preco_pix": 5984.99,
-      "preco_antigo": 8332.22,
-      "loja": "KaBuM!",
-      "obs": "Preço no Pix com o cupom MAC5OFF (5% OFF), que ativa na página do produto. Oferta válida enquanto durarem os estoques. Sujeito a disponibilidade do lote de cupons.",
-      "imagem": "https://images.kabum.com.br/produtos/fotos/1015057/macbook-neo-apple-13-chip-a18-pro-cpu-de-6-nucleos-gpu-de-5-nucleos-256gb-prateado-mhfa4bz-a_1774873804_gg.jpg",
-      "link": "https://tidd.ly/4Aq2MDO",
-      "destaque": true,
-      "atalho": 43
-    },
-    {
-      "titulo": "MacBook Air Apple 13\" – Chip M5, 512GB",
-      "categoria": "Notebooks",
-      "preco": 11299.99,
-      "preco_pix": 10734.99,
-      "preco_antigo": 12420.0,
-      "loja": "KaBuM!",
-      "obs": "Preço no Pix com o cupom MAC5OFF (5% OFF), que ativa na página do produto. Oferta válida enquanto durarem os estoques. Sujeito a disponibilidade do lote de cupons.",
-      "imagem": "https://images.kabum.com.br/produtos/fotos/1014716/macbook-air-apple-13-chip-m5-cpu-de-10-nucleos-gpu-de-8-nucleos-neural-engine-de-16-nucleos-512gb-estelar-mdha4bz-a_1772803146_gg.jpg",
-      "link": "https://tidd.ly/4fGItcQ",
-      "destaque": true,
-      "atalho": 44
-    },
-    {
       "titulo": "Monitor Gamer Curvo ASUS TUF 34\" WQHD 250Hz 0,5ms Fast VA (VG34WQML5A)",
       "categoria": "Monitores",
       "preco": 1859.99,
@@ -176,19 +137,6 @@
       "link": "https://s.shopee.com.br/W8i6ewoKF",
       "destaque": true,
       "atalho": 45
-    },
-    {
-      "titulo": "Monitor Gamer Samsung Odyssey G5 32\" Curvo QHD 165Hz 1ms",
-      "categoria": "Monitores",
-      "preco": 1003.32,
-      "preco_pix": 902.99,
-      "preco_antigo": 2299.0,
-      "loja": "Turum (loja oficial)",
-      "obs": "Preço no Pix com o cupom CASAMELI (10% OFF acima de R$ 199, limite R$ 150; vence 03/12).",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_938567-MLB89730203613_082025-O.webp",
-      "link": "https://meli.la/1oSVQCy",
-      "destaque": true,
-      "atalho": 10
     },
     {
       "titulo": "Samsung Galaxy S26 FE 5G 128GB 8GB RAM – Grafite",
@@ -204,36 +152,10 @@
       "atalho": 37
     },
     {
-      "titulo": "Monitor Gamer Philips Evnia 27\" Full HD IPS 144Hz 0,5ms (27M2N3200NF)",
-      "categoria": "Monitores",
-      "preco": 568.98,
-      "preco_pix": 512.08,
-      "preco_antigo": 1090.0,
-      "loja": "M10INSHOP1 (MercadoLíder Platinum)",
-      "obs": "Preço no Pix com o cupom CASAMELI (10% OFF acima de R$ 199; vence 03/12).",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_997395-MLA114299889989_072026-O.webp",
-      "link": "https://meli.la/2D1zMur",
-      "destaque": true,
-      "atalho": 38
-    },
-    {
-      "titulo": "Notebook Gamer Asus TUF Gaming F16 – Core 5, RTX 3050, 8GB, SSD 512GB, 16\"",
-      "categoria": "Notebooks",
-      "preco": 4648.0,
-      "preco_pix": 4499.0,
-      "preco_antigo": 5099.0,
-      "loja": "Asus (loja oficial)",
-      "obs": "Preço com o cupom que aparece na página do produto. Sem o cupom: R$ 4.648 em 10x sem juros. Vem com Linux.",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_2X_738890-MLB119173469898_112026-O.webp",
-      "link": "https://meli.la/29VgMbi",
-      "destaque": true,
-      "atalho": 36
-    },
-    {
       "titulo": "Notebook ASUS Vivobook 16 – Core i7-1355U, 8GB, SSD 512GB, 16\" FHD",
       "categoria": "Notebooks",
-      "preco": 3846.26,
-      "preco_pix": 3346.26,
+      "preco": 3856.04,
+      "preco_pix": 3356.04,
       "preco_antigo": 4899.0,
       "loja": "Amazon",
       "obs": "Preço com o cupom 25IMPERDIVEL (exclusivo Prime, resgate na página; desconto máx. R$ 500). Vem com Linux. Vendido e entregue pela Amazon.",
@@ -299,24 +221,12 @@
       "preco": 2949.0,
       "preco_antigo": 3222.0,
       "loja": "Samsung (loja oficial)",
-      "obs": "",
+      "obs": "Preço no Pix com o cupom do anúncio.",
       "imagem": "https://http2.mlstatic.com/D_NQ_NP_874400-MLA106481154366_022026-O.webp",
       "link": "https://meli.la/1iZWzdQ",
       "destaque": true,
-      "atalho": 4
-    },
-    {
-      "titulo": "Nintendo Switch OLED 64GB + Super Mario Bros. Wonder",
-      "categoria": "Games",
-      "preco": 1899.0,
-      "preco_pix": 1804.05,
-      "preco_antigo": 2699.0,
-      "loja": "Nintendo (loja oficial)",
-      "obs": "",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_928841-MLA93525033946_102025-O.webp",
-      "link": "https://meli.la/1Aef1cV",
-      "destaque": true,
-      "atalho": 9
+      "atalho": 4,
+      "preco_pix": 2699.0
     },
     {
       "titulo": "GTA V – PS5 (mídia física)",
@@ -359,23 +269,12 @@
       "preco": 192.0,
       "preco_antigo": 299.0,
       "loja": "GameSir (loja oficial)",
-      "obs": "",
+      "obs": "Preço no Pix.",
       "imagem": "https://http2.mlstatic.com/D_NQ_NP_628100-MLA99480320238_112025-O.webp",
       "link": "https://meli.la/318ezWg",
       "destaque": false,
-      "atalho": 7
-    },
-    {
-      "titulo": "Volante Logitech G920 Driving Force (Xbox e PC)",
-      "categoria": "Games",
-      "preco": 1629.0,
-      "preco_antigo": 1999.0,
-      "loja": "Logitech G (loja oficial)",
-      "obs": "",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_686690-MLA99522251226_122025-O.webp",
-      "link": "https://meli.la/2onAAAd",
-      "destaque": false,
-      "preco_pix": 1466.0
+      "atalho": 7,
+      "preco_pix": 172.8
     },
     {
       "titulo": "Headset Gamer Razer BlackShark V2 X 7.1",
