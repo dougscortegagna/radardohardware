@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-12-08 12",
+  "atualizado": "2026-12-08 17",
   "links": {
     "whatsapp": "https://chat.whatsapp.com/CHeaeWX6i3b5tLQquJDWIB",
     "telegram": "https://t.me/radardohardware",
@@ -123,33 +123,36 @@
       "imagem": "https://images.kabum.com.br/produtos/fotos/908152/jogo-borderlands-4-ps5-tt000265ps5_1753820727_gg.jpg",
       "link": "https://tidd.ly/4jsyme2",
       "destaque": true,
-      "atalho": 62
+      "atalho": 62,
+      "grupo": "jogonamao"
     },
     {
       "titulo": "Death Stranding 2: On The Beach – PS5 (mídia física)",
       "categoria": "Games",
       "preco": 212.97,
-      "preco_pix": 149.08,
+      "preco_pix": 106.49,
       "preco_antigo": 371.07,
       "loja": "KaBuM!",
-      "obs": "Preço no Pix com o cupom NINJANELES (30% OFF), que ativa na página do produto. Oferta válida enquanto durarem os estoques. Sujeito a disponibilidade do lote de cupons.",
+      "obs": "Preço no Pix com o cupom JOGONAMAO (50% OFF na seleção de jogos da KaBuM). Oferta válida enquanto durarem os estoques. Sujeito a disponibilidade do lote de cupons.",
       "imagem": "https://images.kabum.com.br/produtos/fotos/726389/jogo-death-stranding-2-on-the-beach-ps5-1000047637_1742926272_gg.jpg",
       "link": "https://tidd.ly/493ByqF",
       "destaque": false,
-      "atalho": 63
+      "atalho": 63,
+      "grupo": "jogonamao"
     },
     {
       "titulo": "SAROS – PS5 (mídia física)",
       "categoria": "Games",
       "preco": 212.97,
-      "preco_pix": 149.08,
+      "preco_pix": 106.49,
       "preco_antigo": 339.68,
       "loja": "KaBuM!",
-      "obs": "Preço no Pix com o cupom NINJANELES (30% OFF), que ativa na página do produto. Oferta válida enquanto durarem os estoques. Sujeito a disponibilidade do lote de cupons.",
+      "obs": "Preço no Pix com o cupom JOGONAMAO (50% OFF na seleção de jogos da KaBuM). Oferta válida enquanto durarem os estoques. Sujeito a disponibilidade do lote de cupons.",
       "imagem": "https://images.kabum.com.br/produtos/fotos/989588/jogo-saros-edicao-standard-para-ps5-1000048816_1765481211_gg.jpg",
       "link": "https://tidd.ly/49NY46V",
       "destaque": false,
-      "atalho": 64
+      "atalho": 64,
+      "grupo": "jogonamao"
     },
     {
       "titulo": "Resident Evil Requiem – Nintendo Switch 2 (mídia física)",
@@ -470,7 +473,221 @@
       "destaque": false,
       "atalho": 12,
       "preco_pix": 279.3
+    },
+    {
+      "titulo": "WWE 2K25 – PS5 (mídia física)",
+      "categoria": "Games",
+      "preco": 145.49,
+      "preco_pix": 72.75,
+      "preco_antigo": 258.23,
+      "loja": "KaBuM!",
+      "obs": "Preço no Pix com o cupom JOGONAMAO (50% OFF na seleção de jogos da KaBuM). Oferta válida enquanto durarem os estoques. Sujeito a disponibilidade do lote de cupons.",
+      "imagem": "https://images.kabum.com.br/produtos/fotos/714258/jogo-wwe-2k25-ps5-tt000263ps5_1739898099_gg.jpg",
+      "link": "https://tidd.ly/4AaNyBE",
+      "destaque": false,
+      "grupo": "jogonamao"
+    },
+    {
+      "titulo": "Harry Potter: Campeões do Quadribol – PS5 (mídia física)",
+      "categoria": "Games",
+      "preco": 179.91,
+      "preco_pix": 89.96,
+      "preco_antigo": 179.91,
+      "loja": "KaBuM!",
+      "obs": "Preço no Pix com o cupom JOGONAMAO (50% OFF na seleção de jogos da KaBuM). Oferta válida enquanto durarem os estoques. Sujeito a disponibilidade do lote de cupons.",
+      "imagem": "https://images.kabum.com.br/produtos/fotos/676242/jogo-harry-potter-campeoes-do-quadribol-ps5-wb000027ps5-_1732215500_gg.jpg",
+      "link": "https://tidd.ly/4973ABC",
+      "destaque": false,
+      "grupo": "jogonamao"
+    },
+    {
+      "titulo": "PAC-MAN World 2 Re-PAC – PS5 (mídia física)",
+      "categoria": "Games",
+      "preco": 190.2,
+      "preco_pix": 95.1,
+      "preco_antigo": 246.22,
+      "loja": "KaBuM!",
+      "obs": "Preço no Pix com o cupom JOGONAMAO (50% OFF na seleção de jogos da KaBuM). Oferta válida enquanto durarem os estoques. Sujeito a disponibilidade do lote de cupons.",
+      "imagem": "https://images.kabum.com.br/produtos/fotos/947294/jogo-pac-man-world-2-re-pac-ps5-nb000259ps5_1762967975_gg.jpg",
+      "link": "https://tidd.ly/4jnTGRW",
+      "destaque": false,
+      "grupo": "jogonamao"
+    },
+    {
+      "titulo": "Horizon Zero Dawn Remastered – PS5 (mídia física)",
+      "categoria": "Games",
+      "preco": 205.9,
+      "preco_pix": 102.95,
+      "preco_antigo": 205.9,
+      "loja": "KaBuM!",
+      "obs": "Preço no Pix com o cupom JOGONAMAO (50% OFF na seleção de jogos da KaBuM). Oferta válida enquanto durarem os estoques. Sujeito a disponibilidade do lote de cupons.",
+      "imagem": "https://images.kabum.com.br/produtos/fotos/644468/jogo-horizon-zero-dawn-remastered-ps5-3005776_1728419314_gg.jpg",
+      "link": "https://tidd.ly/4CQTS3O",
+      "destaque": false,
+      "grupo": "jogonamao"
+    },
+    {
+      "titulo": "Monster Jam Showdown – Nintendo Switch (mídia física)",
+      "categoria": "Games",
+      "preco": 209,
+      "preco_pix": 104.5,
+      "preco_antigo": 249,
+      "loja": "KaBuM!",
+      "obs": "Preço no Pix com o cupom JOGONAMAO (50% OFF na seleção de jogos da KaBuM). Oferta válida enquanto durarem os estoques. Sujeito a disponibilidade do lote de cupons.",
+      "imagem": "https://images.kabum.com.br/produtos/fotos/621423/jogo-monster-jam-showdown-nintendo-switch_1723125241_gg.jpg",
+      "link": "https://tidd.ly/4Bjh9to",
+      "destaque": false,
+      "grupo": "jogonamao"
+    },
+    {
+      "titulo": "Dragon Ball Z: Kakarot DAIMA – PS5 (mídia física)",
+      "categoria": "Games",
+      "preco": 209,
+      "preco_pix": 104.5,
+      "preco_antigo": 309.9,
+      "loja": "KaBuM!",
+      "obs": "Preço no Pix com o cupom JOGONAMAO (50% OFF na seleção de jogos da KaBuM). Oferta válida enquanto durarem os estoques. Sujeito a disponibilidade do lote de cupons.",
+      "imagem": "https://images.kabum.com.br/produtos/fotos/893310/jogo-dragon-ball-z-kakarot-daima-ps5-nb000258ps5_1752000782_gg.jpg",
+      "link": "https://tidd.ly/3VLFd9o",
+      "destaque": false,
+      "grupo": "jogonamao"
+    },
+    {
+      "titulo": "Dragon Age: The Veilguard – PS5 (mídia física)",
+      "categoria": "Games",
+      "preco": 232.4,
+      "preco_pix": 116.2,
+      "preco_antigo": 353.3,
+      "loja": "KaBuM!",
+      "obs": "Preço no Pix com o cupom JOGONAMAO (50% OFF na seleção de jogos da KaBuM). Oferta válida enquanto durarem os estoques. Sujeito a disponibilidade do lote de cupons.",
+      "imagem": "https://images.kabum.com.br/produtos/fotos/638952/jogo-dragon-age-the-veilguard-ps5-ea000008ps5_1727115044_gg.jpg",
+      "link": "https://tidd.ly/4kW0NSP",
+      "destaque": false,
+      "grupo": "jogonamao"
+    },
+    {
+      "titulo": "LEGO Horizon Adventures – PS5 (mídia física)",
+      "categoria": "Games",
+      "preco": 235.9,
+      "preco_pix": 117.95,
+      "preco_antigo": 235.9,
+      "loja": "KaBuM!",
+      "obs": "Preço no Pix com o cupom JOGONAMAO (50% OFF na seleção de jogos da KaBuM). Oferta válida enquanto durarem os estoques. Sujeito a disponibilidade do lote de cupons.",
+      "imagem": "https://images.kabum.com.br/produtos/fotos/643086/jogo-lego-horizon-adventures-ps5-1000043538_1728387548_gg.jpg",
+      "link": "https://tidd.ly/4CQC74D",
+      "destaque": false,
+      "grupo": "jogonamao"
+    },
+    {
+      "titulo": "Life Is Strange: Double Exposure – Nintendo Switch (mídia física)",
+      "categoria": "Games",
+      "preco": 249,
+      "preco_pix": 124.5,
+      "preco_antigo": 349.9,
+      "loja": "KaBuM!",
+      "obs": "Preço no Pix com o cupom JOGONAMAO (50% OFF na seleção de jogos da KaBuM). Oferta válida enquanto durarem os estoques. Sujeito a disponibilidade do lote de cupons.",
+      "imagem": "https://images.kabum.com.br/produtos/fotos/708316/jogo-life-is-strange-double-exposure-nintendo-switch-se000274nsw_1739210163_gg.jpg",
+      "link": "https://tidd.ly/49FjhQy",
+      "destaque": false,
+      "grupo": "jogonamao"
+    },
+    {
+      "titulo": "Vampire: The Masquerade – Bloodlines 2 – PS5 (mídia física)",
+      "categoria": "Games",
+      "preco": 249,
+      "preco_pix": 124.5,
+      "preco_antigo": 332.74,
+      "loja": "KaBuM!",
+      "obs": "Preço no Pix com o cupom JOGONAMAO (50% OFF na seleção de jogos da KaBuM). Oferta válida enquanto durarem os estoques. Sujeito a disponibilidade do lote de cupons.",
+      "imagem": "https://images.kabum.com.br/produtos/fotos/938863/jogo-vampire-masquerade-bloodlines-2-pl0000010ps5_1761661506_gg.jpg",
+      "link": "https://tidd.ly/49eShHt",
+      "destaque": false,
+      "grupo": "jogonamao"
+    },
+    {
+      "titulo": "Monster Hunter Wilds – PS5 (mídia física)",
+      "categoria": "Games",
+      "preco": 251.08,
+      "preco_pix": 125.54,
+      "preco_antigo": 322.96,
+      "loja": "KaBuM!",
+      "obs": "Preço no Pix com o cupom JOGONAMAO (50% OFF na seleção de jogos da KaBuM). Oferta válida enquanto durarem os estoques. Sujeito a disponibilidade do lote de cupons.",
+      "imagem": "https://images.kabum.com.br/produtos/fotos/703110/jogo-monster-hunter-wilds-ps5-cp000027ps5_1738066919_gg.jpg",
+      "link": "https://tidd.ly/3WhHedB",
+      "destaque": false,
+      "grupo": "jogonamao"
+    },
+    {
+      "titulo": "Star Wars Outlaws – PS5 (mídia física)",
+      "categoria": "Games",
+      "preco": 260.91,
+      "preco_pix": 130.46,
+      "preco_antigo": 260.91,
+      "loja": "KaBuM!",
+      "obs": "Preço no Pix com o cupom JOGONAMAO (50% OFF na seleção de jogos da KaBuM). Oferta válida enquanto durarem os estoques. Sujeito a disponibilidade do lote de cupons.",
+      "imagem": "https://images.kabum.com.br/produtos/fotos/617744/jogo-star-wars-outlaws-ps5-ub000076ps5_1722019734_gg.jpg",
+      "link": "https://tidd.ly/4k38YM3",
+      "destaque": false,
+      "grupo": "jogonamao"
+    },
+    {
+      "titulo": "Street Fighter 6 Years 1-2 Fighters Edition – PS4 (mídia física)",
+      "categoria": "Games",
+      "preco": 265.9,
+      "preco_pix": 132.95,
+      "preco_antigo": 265.9,
+      "loja": "KaBuM!",
+      "obs": "Preço no Pix com o cupom JOGONAMAO (50% OFF na seleção de jogos da KaBuM). Oferta válida enquanto durarem os estoques. Sujeito a disponibilidade do lote de cupons.",
+      "imagem": "https://images.kabum.com.br/produtos/fotos/906533/jogo-street-fighter-6-years-1-2-fighters-edition-ps4-cp000029ps4_1753799836_gg.jpg",
+      "link": "https://tidd.ly/4jFsNba",
+      "destaque": false,
+      "grupo": "jogonamao"
+    },
+    {
+      "titulo": "NBA 2K26 – PS5 (mídia física)",
+      "categoria": "Games",
+      "preco": 295.91,
+      "preco_pix": 147.96,
+      "preco_antigo": 368.32,
+      "loja": "KaBuM!",
+      "obs": "Preço no Pix com o cupom JOGONAMAO (50% OFF na seleção de jogos da KaBuM). Oferta válida enquanto durarem os estoques. Sujeito a disponibilidade do lote de cupons.",
+      "imagem": "https://images.kabum.com.br/produtos/fotos/908153/jogo-nba-2026-ps5-tt000266ps5_1753824043_gg.jpg",
+      "link": "https://tidd.ly/4tOdiSX",
+      "destaque": false,
+      "grupo": "jogonamao"
+    },
+    {
+      "titulo": "Street Fighter 6 Years 1-2 Fighters Edition – PS5 (mídia física)",
+      "categoria": "Games",
+      "preco": 297.5,
+      "preco_pix": 148.75,
+      "preco_antigo": 297.5,
+      "loja": "KaBuM!",
+      "obs": "Preço no Pix com o cupom JOGONAMAO (50% OFF na seleção de jogos da KaBuM). Oferta válida enquanto durarem os estoques. Sujeito a disponibilidade do lote de cupons.",
+      "imagem": "https://images.kabum.com.br/produtos/fotos/906532/jogo-street-fighter-6-years-1-2-fighters-edition-ps5-cp000030ps5_1753799316_gg.jpg",
+      "link": "https://tidd.ly/4AaNzFI",
+      "destaque": false,
+      "grupo": "jogonamao"
+    },
+    {
+      "titulo": "Final Fantasy IX – Nintendo Switch (mídia física)",
+      "categoria": "Games",
+      "preco": 316.11,
+      "preco_pix": 158.06,
+      "preco_antigo": 316.11,
+      "loja": "KaBuM!",
+      "obs": "Preço no Pix com o cupom JOGONAMAO (50% OFF na seleção de jogos da KaBuM). Oferta válida enquanto durarem os estoques. Sujeito a disponibilidade do lote de cupons.",
+      "imagem": "https://images.kabum.com.br/produtos/fotos/1017068/jogo-final-fantasy-ix-nintendo-switch-se000294nsw_1778586886_gg.jpg",
+      "link": "https://tidd.ly/4ACNuM6",
+      "destaque": false,
+      "grupo": "jogonamao"
     }
   ],
-  "grupos": []
+  "grupos": [
+    {
+      "id": "jogonamao",
+      "titulo": "Jogos com 50% OFF na KaBuM",
+      "sub": "Cupom JOGONAMAO na seleção de jogos (PS5, PS4 e Switch). Enquanto durarem os cupons."
+    }
+  ]
 }
