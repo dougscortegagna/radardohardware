@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-09 12",
+ "atualizado": "2026-12-09 16",
  "links": {
   "whatsapp": "https://chat.whatsapp.com/CHeaeWX6i3b5tLQquJDWIB",
   "telegram": "https://t.me/radardohardware",
@@ -8,6 +8,58 @@
   "x": "https://x.com/radardohardware"
  },
  "ofertas": [
+  {
+   "titulo": "Console PlayStation 5 com leitor de discos 1TB + ASTRO BOT + Gran Turismo 7",
+   "categoria": "Games",
+   "preco": 5099.0,
+   "preco_pix": 4699.0,
+   "preco_antigo": 5114.07,
+   "loja": "KaBuM!",
+   "obs": "Preço no Pix com o cupom GARANTEOSEU (R$ 400 OFF), que ativa na página do produto. Oferta válida enquanto durarem os estoques. Sujeito a disponibilidade do lote de cupons.",
+   "imagem": "https://images.kabum.com.br/produtos/fotos/934759/console-sony-playstation-5-com-leitor-de-discos-ssd-1tb-controle-sem-fio-dualsense-2-jogos_1760736613_gg.jpg",
+   "link": "https://tidd.ly/3Xsc1Vy",
+   "destaque": true,
+   "atalho": 69
+  },
+  {
+   "titulo": "Placa de Vídeo ASUS Prime RX 9070 XT OC 16GB GDDR6",
+   "categoria": "Placas de Vídeo",
+   "preco": 7799.99,
+   "preco_pix": 7019.99,
+   "preco_antigo": 9411.75,
+   "loja": "KaBuM!",
+   "obs": "Preço no Pix com o cupom ZAFADINHO10 (10% OFF), que ativa na página do produto. Oferta válida enquanto durarem os estoques. Sujeito a disponibilidade do lote de cupons.",
+   "imagem": "https://images.kabum.com.br/produtos/fotos/690385/placa-de-video-asus-prime-rx9070xt-o16g-90yv0l71-m0na00_1741002073_gg.jpg",
+   "link": "https://tidd.ly/4k4slo6",
+   "destaque": true,
+   "atalho": 70
+  },
+  {
+   "titulo": "Placa de Vídeo ASUS Prime RX 9070 EVO OC Edition 16GB GDDR6",
+   "categoria": "Placas de Vídeo",
+   "preco": 6799.99,
+   "preco_pix": 6119.99,
+   "preco_antigo": 8662.63,
+   "loja": "KaBuM!",
+   "obs": "Preço no Pix com o cupom ZAFADINHO10 (10% OFF), que ativa na página do produto. Oferta válida enquanto durarem os estoques. Sujeito a disponibilidade do lote de cupons.",
+   "imagem": "https://images.kabum.com.br/produtos/fotos/1085939/placa-de-video-asus-prime-rx-9070-evo-oc-edition-amd-radeon-16gb-gddr6-90yv0mq0-m0aa00_1795451270_gg.jpg",
+   "link": "https://tidd.ly/4jvpkNu",
+   "destaque": false,
+   "atalho": 71
+  },
+  {
+   "titulo": "Monitor Gamer TCL 24G54 24\" Full HD Mini LED 100Hz HDR 450",
+   "categoria": "Monitores",
+   "preco": 649.99,
+   "preco_pix": 617.49,
+   "preco_antigo": 1333.32,
+   "loja": "KaBuM!",
+   "obs": "Preço no Pix com o cupom ESQUENTA (5% OFF), que ativa na página do produto. Oferta válida enquanto durarem os estoques. Sujeito a disponibilidade do lote de cupons.",
+   "imagem": "https://images.kabum.com.br/produtos/fotos/1067168/monitor-gamer-tcl-24g54-24-full-hd-mini-led-100hz-hdr-450-preto-24g54_1789385248_gg.jpg",
+   "link": "https://tidd.ly/4jsd6Fj",
+   "destaque": false,
+   "atalho": 72
+  },
   {
    "titulo": "Console Nintendo Switch 2 + EA SPORTS FC 27 (Bundle, jogo digital)",
    "categoria": "Games",
