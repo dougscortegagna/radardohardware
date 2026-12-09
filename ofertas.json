@@ -9,6 +9,19 @@
  },
  "ofertas": [
   {
+   "titulo": "Relógio inteligente Samsung Galaxy Watch8 44mm Bluetooth (preto grafite)",
+   "categoria": "Celulares",
+   "preco": 1178.44,
+   "preco_pix": 1060.6,
+   "preco_antigo": 3199.0,
+   "loja": "Samsung (loja oficial)",
+   "obs": "Com o cupom 15OFFWATCH (15% OFF, aplicado no pagamento) sai por cerca de R$ 901 no Pix. Preço sujeito a alteração.",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_765996-MLA101909355643_122025-O.webp",
+   "link": "https://meli.la/2v3vdzo",
+   "destaque": true,
+   "atalho": 73
+  },
+  {
    "titulo": "Console PlayStation 5 com leitor de discos 1TB + ASTRO BOT + Gran Turismo 7",
    "categoria": "Games",
    "preco": 5099.0,
