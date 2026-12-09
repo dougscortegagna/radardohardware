@@ -9,6 +9,19 @@
  },
  "ofertas": [
   {
+   "titulo": "Console Nintendo Switch + Super Mario Bros. Wonder + 3 meses de Nintendo Switch Online",
+   "categoria": "Games",
+   "preco": 1735.54,
+   "preco_pix": 1360.56,
+   "preco_antigo": 1735.54,
+   "loja": "Amazon",
+   "obs": "Preço no Pix com os descontos à vista que aparecem no fechamento do pedido. Preço sujeito a alteração.",
+   "imagem": "https://images.kabum.com.br/produtos/fotos/924900/kit-nintendo-switch-super-mario-bros-wonder-3-meses-de-assinatura-nintendo-switch-online-nt000054nsw-_1762517442_gg.jpg",
+   "link": "https://link.amazon/B0fRxiddO",
+   "destaque": true,
+   "atalho": 75
+  },
+  {
    "titulo": "Relógio inteligente Samsung Galaxy Watch8 44mm Bluetooth (preto grafite)",
    "categoria": "Celulares",
    "preco": 1178.44,
