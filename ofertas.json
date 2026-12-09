@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-09 10",
+ "atualizado": "2026-12-09 12",
  "links": {
   "whatsapp": "https://chat.whatsapp.com/CHeaeWX6i3b5tLQquJDWIB",
   "telegram": "https://t.me/radardohardware",
@@ -8,6 +8,19 @@
   "x": "https://x.com/radardohardware"
  },
  "ofertas": [
+  {
+   "titulo": "Console Nintendo Switch 2 + EA SPORTS FC 27 (Bundle, jogo digital)",
+   "categoria": "Games",
+   "preco": 4099.0,
+   "preco_pix": 3679.08,
+   "preco_antigo": 4099.0,
+   "loja": "KaBuM! (Shopee Mall)",
+   "obs": "Preço no Pix com o cupom da loja, que ativa na página do produto (Compre com cupom). Vendido pela KaBuM! na Shopee. Oferta válida enquanto durarem os estoques e cupons.",
+   "imagem": "https://down-br.img.susercontent.com/file/sg-11134201-82592-muv60175ljpg2e",
+   "link": "https://s.shopee.com.br/7VIbrjuAhp",
+   "destaque": true,
+   "atalho": 68
+  },
   {
    "titulo": "Console Nintendo Switch 2 + EA SPORTS FC 27 (Bundle, jogo digital)",
    "categoria": "Games",
