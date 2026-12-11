@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-09 16",
+ "atualizado": "2026-12-11 14",
  "links": {
   "whatsapp": "https://chat.whatsapp.com/CHeaeWX6i3b5tLQquJDWIB",
   "telegram": "https://t.me/radardohardware",
@@ -8,6 +8,19 @@
   "x": "https://x.com/radardohardware"
  },
  "ofertas": [
+  {
+   "titulo": "Console PlayStation 5 Slim Edição Digital 825GB",
+   "categoria": "Games",
+   "preco": 5594.0,
+   "preco_pix": 5294.0,
+   "preco_antigo": 5594.0,
+   "loja": "KaBuM! (loja oficial)",
+   "obs": "Com o cupom MELHORESPRECOS aplicado no pagamento, sai por R$ 3.998,08 no Pix; o cupom tem uso limitado, confira se ainda vale. Preço sujeito a alteração.",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_2X_971864-MLA91925160023_092025-F.webp",
+   "link": "https://meli.la/1MtzpCf",
+   "destaque": true,
+   "atalho": 77
+  },
   {
    "titulo": "Apple iPhone 15 128GB (preto)",
    "categoria": "Celulares",
