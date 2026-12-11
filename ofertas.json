@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-11 15",
+ "atualizado": "2026-12-11 17",
  "links": {
   "whatsapp": "https://chat.whatsapp.com/CHeaeWX6i3b5tLQquJDWIB",
   "telegram": "https://t.me/radardohardware",
@@ -8,6 +8,19 @@
   "x": "https://x.com/radardohardware"
  },
  "ofertas": [
+  {
+   "titulo": "Water Cooler Corsair Nautilus 360 ARGB, 360mm, AMD e Intel",
+   "categoria": "Coolers",
+   "preco": 688.8,
+   "preco_pix": 619.99,
+   "preco_antigo": 811.1,
+   "loja": "KaBuM!",
+   "obs": "Preço à vista no Pix. Oferta válida enquanto durarem os estoques.",
+   "imagem": "https://images.kabum.com.br/produtos/fotos/688180/water-cooler-corsair-nautilus-360-argb-360mm-amd-e-intel-preto-cw-9060093-ww_1743100319_gg.jpg",
+   "link": "https://tidd.ly/4lfWVfm",
+   "destaque": true,
+   "atalho": 86
+  },
   {
    "titulo": "Mouse Gamer Sem Fio Razer Viper V3 Pro SE, 35.000 DPI, Ultra-Leve",
    "categoria": "Periféricos",
