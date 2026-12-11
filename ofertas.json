@@ -9,6 +9,19 @@
  },
  "ofertas": [
   {
+   "titulo": "Gabinete Gamer Corsair 3500X RS-R ARGB, Mid Tower, Vidro Temperado, 3 Ventoinhas",
+   "categoria": "Gabinetes",
+   "preco": 633.3,
+   "preco_pix": 569.99,
+   "preco_antigo": 633.3,
+   "loja": "KaBuM!",
+   "obs": "Preço à vista no Pix (10% OFF). Oferta válida enquanto durarem os estoques.",
+   "imagem": "https://images.kabum.com.br/produtos/fotos/989686/gabinete-gamer-corsair-3500x-rsr-argb-mid-tower-lateral-e-frontal-em-vidro-temperado-3-ventoinhas-rsr-argb-preto-cc-9011322-ww_1793995147_gg.jpg",
+   "link": "https://tidd.ly/4AC2ud3",
+   "destaque": true,
+   "atalho": 87
+  },
+  {
    "titulo": "Water Cooler Corsair Nautilus 360 ARGB, 360mm, AMD e Intel",
    "categoria": "Coolers",
    "preco": 688.8,
