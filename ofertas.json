@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-12 09",
+ "atualizado": "2026-12-12 10",
  "links": {
   "whatsapp": "https://chat.whatsapp.com/CHeaeWX6i3b5tLQquJDWIB",
   "telegram": "https://t.me/radardohardware",
@@ -8,6 +8,45 @@
   "x": "https://x.com/radardohardware"
  },
  "ofertas": [
+  {
+   "titulo": "Monitor Gamer Samsung Odyssey G5 32\" Curvo QHD 165Hz 1ms (LS32CG552)",
+   "categoria": "Monitores",
+   "preco": 1120.88,
+   "preco_pix": 1087.25,
+   "preco_antigo": 1699.0,
+   "loja": "Samsung (loja oficial)",
+   "obs": "Preço no Pix. Hoje (12/12) o cupom SEMPREOFF (15% OFF, desconto máximo de R$ 150) pode baixar mais no pagamento, se o produto for elegível. Preço sujeito a alteração.",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_2X_987462-MLA99509630578_112025-F.webp",
+   "link": "https://meli.la/1rr9jHr",
+   "destaque": true,
+   "atalho": 10
+  },
+  {
+   "titulo": "Monitor Gamer ASUS TUF Gaming Series 5 27\" Full HD Fast IPS 260Hz 0,3ms (VG279QM5F)",
+   "categoria": "Monitores",
+   "preco": 910.79,
+   "preco_pix": 837.93,
+   "preco_antigo": 910.79,
+   "loja": "KaBuM! (Shopee Mall)",
+   "obs": "Preço no Pix na página do produto. Os cupons da Shopee 12.12, aplicados no carrinho, podem baixar mais. Oferta válida enquanto durarem os estoques.",
+   "imagem": "https://down-br.img.susercontent.com/file/sg-11134201-8258s-muc6ysgdvcw8fb",
+   "link": "https://s.shopee.com.br/7VIgUHpBHN",
+   "destaque": true,
+   "atalho": 88
+  },
+  {
+   "titulo": "Monitor Gamer LG UltraGear 24\" Full HD IPS 180Hz 1ms (24GS60F-B)",
+   "categoria": "Monitores",
+   "preco": 580.0,
+   "preco_pix": 533.6,
+   "preco_antigo": 580.0,
+   "loja": "Inpower (Shopee Mall)",
+   "obs": "Preço no Pix na página do produto. Os cupons da Shopee 12.12, aplicados no carrinho, podem baixar mais. Oferta válida enquanto durarem os estoques.",
+   "imagem": "https://down-br.img.susercontent.com/file/sg-11134201-7rdvt-lyqmlhtjfocm61",
+   "link": "https://s.shopee.com.br/7fc6gaoXwQ",
+   "destaque": false,
+   "atalho": 89
+  },
   {
    "titulo": "Gabinete Gamer Corsair 3500X RS-R ARGB, Mid Tower, Vidro Temperado, 3 Ventoinhas",
    "categoria": "Gabinetes",
@@ -479,11 +518,11 @@
   {
    "titulo": "Monitor Gamer Curvo ASUS TUF 34\" WQHD 250Hz 0,5ms Fast VA (VG34WQML5A)",
    "categoria": "Monitores",
-   "preco": 1859.99,
-   "preco_pix": 1850.22,
+   "preco": 1859.07,
+   "preco_pix": 1624.83,
    "preco_antigo": 2111.0,
    "loja": "KaBuM! (Shopee Mall)",
-   "obs": "Preço no Pix com cupom que ativa na página do produto. Oferta válida enquanto durarem os estoques.",
+   "obs": "Preço no Pix na página do produto. Os cupons da Shopee 12.12, aplicados no carrinho, podem baixar mais. Oferta válida enquanto durarem os estoques.",
    "imagem": "https://down-br.img.susercontent.com/file/sg-11134201-825ah-mu41v1w598g466",
    "link": "https://s.shopee.com.br/W8i6ewoKF",
    "destaque": true,
