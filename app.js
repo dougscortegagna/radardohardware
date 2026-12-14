@@ -3,7 +3,7 @@
   const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
   const menor = (o) => (o.preco_pix && o.preco_pix < o.preco ? o.preco_pix : o.preco);
   const temPix = (o) => !!(o.preco_pix && o.preco_pix < o.preco);
-  const fmtData = (iso) => { const [a, m, d] = iso.split('-'); return `${d}/${m}/${a}`; };
+  const fmtData = (iso) => { const [a, m, d] = String(iso).slice(0, 10).split('-'); return `${d}/${m}/${a}`; };
 
   document.getElementById('ano').textContent = new Date().getFullYear();
 
