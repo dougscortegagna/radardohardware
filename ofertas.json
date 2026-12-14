@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-14 10",
+ "atualizado": "2026-12-14 10:30",
  "links": {
   "whatsapp": "https://chat.whatsapp.com/CHeaeWX6i3b5tLQquJDWIB",
   "telegram": "https://t.me/radardohardware",
@@ -8,6 +8,42 @@
   "x": "https://x.com/radardohardware"
  },
  "ofertas": [
+  {
+   "titulo": "Placa-Mãe ASUS TUF Gaming A620AM-PLUS (AM5, DDR5, mATX)",
+   "categoria": "Hardware",
+   "preco": 643.37,
+   "loja": "KaBuM! (Shopee Mall)",
+   "obs": "Preço no Pix com o cupom do anúncio.",
+   "imagem": "https://down-br.img.susercontent.com/file/sg-11134201-825ba-muc5uc8bxati9a",
+   "link": "https://s.shopee.com.br/AAJUtPtImX",
+   "destaque": true,
+   "atalho": 94,
+   "preco_pix": 591.86
+  },
+  {
+   "titulo": "Volante Logitech G920 Driving Force (Xbox Series X|S, Xbox One e PC)",
+   "categoria": "Periféricos",
+   "preco": 1599.0,
+   "loja": "KaBuM! (Shopee Mall)",
+   "obs": "Preço no Pix com o cupom do anúncio.",
+   "imagem": "https://down-br.img.susercontent.com/file/sg-11134201-8259j-muc73xxgjn5v5f",
+   "link": "https://s.shopee.com.br/AKcv5isfRa",
+   "destaque": true,
+   "atalho": 95,
+   "preco_pix": 1397.53
+  },
+  {
+   "titulo": "Monitor Gigabyte GS24F14 23,8\" Full HD IPS 144Hz 1ms",
+   "categoria": "Monitores",
+   "preco": 536.64,
+   "preco_antigo": 799.0,
+   "loja": "Gigabyte (loja oficial)",
+   "obs": "Loja oficial da marca.",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_872401-MLA113528429319_062026-O.webp",
+   "link": "https://meli.la/2roMhMg",
+   "destaque": false,
+   "atalho": 96
+  },
   {
    "titulo": "Celular Samsung Galaxy S26 5G 256GB, 12GB RAM, Galaxy AI (preto)",
    "categoria": "Celulares",
