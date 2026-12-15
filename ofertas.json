@@ -9,6 +9,19 @@
  },
  "ofertas": [
   {
+   "titulo": "Fone Bluetooth soundcore P20i da Anker – BT 5.3, 30h de bateria, IPX5",
+   "categoria": "Áudio",
+   "preco": 114.0,
+   "preco_antigo": 249.0,
+   "loja": "AnkerDirect BR (enviado pela Amazon)",
+   "obs": "Preço no Pix (5% OFF à vista). Levando 2 ou mais, a Amazon dá mais 10% OFF. Preço sujeito a alteração.",
+   "imagem": "img/soundcore-p20i.jpg",
+   "link": "https://link.amazon/B06fQJdMo",
+   "destaque": true,
+   "atalho": 100,
+   "preco_pix": 108.3
+  },
+  {
    "titulo": "Mouse Gamer sem fio Logitech G305 LIGHTSPEED 12.000 DPI – Azul",
    "categoria": "Periféricos",
    "preco": 152.99,
