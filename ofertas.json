@@ -9,6 +9,19 @@
  },
  "ofertas": [
   {
+   "titulo": "Notebook Acer Aspire Go 15 AG15-51P-59SM – Core i5 120U, 8GB, SSD 256GB, 15,3\" WUXGA IPS, Linux",
+   "categoria": "Notebooks",
+   "preco": 3554.44,
+   "preco_antigo": 6099.0,
+   "loja": "Vikings (loja oficial)",
+   "obs": "Preço no Pix. Com o cupom VALEPROMOS (aplicado no pagamento) sai R$ 3.109. Preço sujeito a alteração.",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_2X_742870-MLA117084431609_092026-F.webp",
+   "link": "https://meli.la/2EXuNRF",
+   "destaque": true,
+   "atalho": 101,
+   "preco_pix": 3199.0
+  },
+  {
    "titulo": "Fone Bluetooth soundcore P20i da Anker – BT 5.3, 30h de bateria, IPX5",
    "categoria": "Áudio",
    "preco": 120.0,
