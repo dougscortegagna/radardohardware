@@ -557,6 +557,18 @@
       "destaque": false,
       "atalho": 7,
       "preco_pix": 186.24
+    },
+    {
+      "titulo": "Pen Drive Kingston DataTraveler 70 128GB USB-C 3.2",
+      "categoria": "Armazenamento",
+      "preco": 102.64,
+      "preco_antigo": 117.64,
+      "loja": "KaBuM! (loja oficial)",
+      "obs": "Preço com cupom de 12% que ativa na página do produto. Também em 4x sem juros. Preço sujeito a alteração.",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_699119-MLB121645772480_122026-O.webp",
+      "link": "https://meli.la/1TeEmSi",
+      "destaque": false,
+      "atalho": 106
     }
   ],
   "grupos": []
