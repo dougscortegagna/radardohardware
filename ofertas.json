@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-15",
+ "atualizado": "2026-12-16",
  "links": {
   "whatsapp": "https://chat.whatsapp.com/CHeaeWX6i3b5tLQquJDWIB",
   "telegram": "https://t.me/radardohardware",
@@ -8,6 +8,19 @@
   "x": "https://x.com/radardohardware"
  },
  "ofertas": [
+  {
+   "titulo": "Smartphone Motorola Edge 70 Pro 5G 256GB, 12GB RAM, tela 1.5K AMOLED 144Hz, bateria 6500 mAh, IP68/IP69",
+   "categoria": "Celulares",
+   "preco": 3149.1,
+   "preco_antigo": 3776.67,
+   "loja": "Loja Motorola Oficial (entregue pelo Magalu)",
+   "obs": "Preço no Pix com o cupom TOMA200 (R$ 200 OFF), que aparece na página do produto. Sem o cupom sai R$ 3.149,10 no Pix.",
+   "imagem": "https://a-static.mlcdn.com.br/1000x1000/smartphone-motorola-edge-70-pro-5g-256gb-12gb-ram-12gb-ram-boost-4-cameras-de-50mp-tela-1-5k-extreme-amoled-144hz-bateria-6500-mah-ip68-ip69/lojamotorolaoficial/1904/61d9ffdbad97a63b7ffeb8bcd87100bf.jpeg",
+   "link": "https://www.magazinevoce.com.br/magazineradarhardware/smartphone-motorola-edge-70-pro-5g-256gb-12gb-ram-12gb-ram-boost-4-cameras-de-50mp-tela-1-5k-extreme-amoled-144hz-bateria-6500-mah-ip68-ip69/p/gk1e4kadg5/te/srmt/?seller_id=lojamotorolaoficial",
+   "destaque": true,
+   "atalho": 102,
+   "preco_pix": 2949.1
+  },
   {
    "titulo": "Notebook Acer Aspire Go 15 AG15-51P-59SM – Core i5 120U, 8GB, SSD 256GB, 15,3\" WUXGA IPS, Linux",
    "categoria": "Notebooks",
