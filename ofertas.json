@@ -9,6 +9,43 @@
  },
  "ofertas": [
   {
+   "titulo": "Processador AMD Ryzen 7 7800X3D – 8 núcleos, 16 threads, cache 104MB, AM5",
+   "categoria": "Processadores",
+   "preco": 2529.4,
+   "loja": "KaBuM!",
+   "obs": "Preço à vista no Pix. Oferta válida enquanto durarem os estoques. Sujeito a disponibilidade do lote de cupons.",
+   "imagem": "https://images.kabum.com.br/produtos/fotos/426262/processador-amd-ryzen-7-7800x3d-5-0ghz-max-turbo-cache-104mb-am5-8-nucleos-video-integrado-100-100000910wof_1680784502_gg.jpg",
+   "link": "https://tidd.ly/4BDiuvr",
+   "destaque": true,
+   "atalho": 103,
+   "preco_pix": 2149.99
+  },
+  {
+   "titulo": "Fonte XPG CoreShift II VE 850W, 80 Plus Gold",
+   "categoria": "Fontes",
+   "preco": 389.99,
+   "loja": "KaBuM!",
+   "obs": "Preço no Pix com o cupom PRESENTE (5% OFF), que ativa na página do produto. Oferta válida enquanto durarem os estoques. Sujeito a disponibilidade do lote de cupons.",
+   "imagem": "https://images.kabum.com.br/produtos/fotos/1059447/fonte-xpg-coreshift-ii-ve-850w-80-plus-gold-preto-coreshiftiive850gd-bkcbr_1794252608_gg.jpg",
+   "link": "https://tidd.ly/4jJqSC8",
+   "destaque": true,
+   "atalho": 104,
+   "preco_pix": 370.49
+  },
+  {
+   "titulo": "Fone Bluetooth soundcore Q30 da Anker – ANC, 80h de bateria, LDAC, multiponto",
+   "categoria": "Áudio",
+   "preco": 382.99,
+   "preco_antigo": 466.0,
+   "loja": "AnkerDirect BR (enviado pela Amazon)",
+   "obs": "Preço no Pix (5% OFF à vista). Várias cores pelo mesmo preço. Preço sujeito a alteração.",
+   "imagem": "img/soundcore-q30.jpg",
+   "link": "https://link.amazon/B05jZt1Wy",
+   "destaque": true,
+   "atalho": 105,
+   "preco_pix": 363.84
+  },
+  {
    "titulo": "Smartphone Motorola Edge 70 Pro 5G 256GB, 12GB RAM, tela 1.5K AMOLED 144Hz, bateria 6500 mAh, IP68/IP69",
    "categoria": "Celulares",
    "preco": 3149.1,
