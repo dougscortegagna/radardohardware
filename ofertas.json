@@ -9,6 +9,18 @@
   },
   "ofertas": [
     {
+      "titulo": "God of War: Laufey – PS5 (pré-venda)",
+      "categoria": "Games",
+      "preco": 278.3,
+      "preco_antigo": 371.07,
+      "loja": "KaBuM!",
+      "obs": "Preço no Pix com o cupom CHAMAOPAI (25% OFF). Pré-venda: envio a partir de 20/05/2027. Oferta válida enquanto durarem os estoques. Sujeito a disponibilidade do lote de cupons.",
+      "imagem": "img/god-of-war-laufey-ps5.jpg",
+      "link": "https://tidd.ly/4gh02R1",
+      "destaque": false,
+      "atalho": 106
+    },
+    {
       "titulo": "Pen Drive Kingston DataTraveler 70 128GB USB-C 3.2",
       "categoria": "Armazenamento",
       "preco": 102.64,
