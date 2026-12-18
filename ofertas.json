@@ -9,6 +9,18 @@
   },
   "ofertas": [
     {
+      "titulo": "Bundle Nintendo Switch 2 256GB + Nintendo Switch Sports Resort + 3 meses de Switch Online",
+      "categoria": "Games",
+      "preco": 3999.0,
+      "preco_pix": 3699.0,
+      "loja": "Magalu",
+      "obs": "Preço com o cupom INFLU300 (R$ 300 OFF), aplicado no app do Magalu. Sem cupom: R$ 3.999 no Pix. Oferta válida enquanto durarem os estoques.",
+      "imagem": "img/kabum-sw2-1812.jpg",
+      "link": "https://www.magazinevoce.com.br/magazineradarhardware/nintendo-switch-2-2026-256gb-2-controles-joy-con-preto-bundle-nintendo-switch-sports-resort/p/242951600/ga/cns2/?seller_id=magazineluiza",
+      "destaque": true,
+      "atalho": 110
+    },
+    {
       "titulo": "Bundle Nintendo Switch 2 + Nintendo Switch Sports Resort (digital) + 3 meses de Switch Online",
       "categoria": "Games",
       "preco": 4199.9,
