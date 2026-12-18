@@ -9,6 +9,44 @@
   },
   "ofertas": [
     {
+      "titulo": "Bundle Nintendo Switch 2 + Nintendo Switch Sports Resort (digital) + 3 meses de Switch Online",
+      "categoria": "Games",
+      "preco": 4199.9,
+      "preco_pix": 3899.9,
+      "preco_antigo": 4463.07,
+      "loja": "KaBuM!",
+      "obs": "Preço no Pix com o cupom 300DEPRAIA (R$ 300 OFF), que ativa na página do produto. Oferta válida enquanto durarem os estoques. Sujeito a disponibilidade do lote de cupons.",
+      "imagem": "img/kabum-sw2-1812.jpg",
+      "link": "https://tidd.ly/4gdePMw",
+      "destaque": true,
+      "atalho": 107
+    },
+    {
+      "titulo": "EA Sports FC 26 – PS5",
+      "categoria": "Games",
+      "preco": 185.9,
+      "preco_pix": 102.25,
+      "preco_antigo": 352.47,
+      "loja": "KaBuM!",
+      "obs": "Preço no Pix com o cupom TAIMPEDIDO (45% OFF), que ativa na página do produto. Oferta válida enquanto durarem os estoques. Sujeito a disponibilidade do lote de cupons.",
+      "imagem": "img/kabum-fc26-1812.jpg",
+      "link": "https://tidd.ly/4B4IakA",
+      "destaque": true,
+      "atalho": 108
+    },
+    {
+      "titulo": "Marvel's Wolverine – PS5",
+      "categoria": "Games",
+      "preco": 279.0,
+      "preco_pix": 153.45,
+      "loja": "KaBuM!",
+      "obs": "Preço no Pix com o cupom TIOLOGAN (45% OFF), que ativa na página do produto. Oferta válida enquanto durarem os estoques. Sujeito a disponibilidade do lote de cupons.",
+      "imagem": "img/kabum-wolv-1812.jpg",
+      "link": "https://tidd.ly/4a4EVhj",
+      "destaque": true,
+      "atalho": 109
+    },
+    {
       "titulo": "God of War: Laufey – PS5 (mídia física, pré-venda)",
       "categoria": "Games",
       "preco": 278.3,
