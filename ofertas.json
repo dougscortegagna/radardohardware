@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-12-16",
+  "atualizado": "2026-12-21",
   "links": {
     "whatsapp": "https://chat.whatsapp.com/CHeaeWX6i3b5tLQquJDWIB",
     "telegram": "https://t.me/radardohardware",
@@ -8,6 +8,19 @@
     "x": "https://x.com/radardohardware"
   },
   "ofertas": [
+    {
+      "titulo": "Notebook Acer Aspire 5 15,6\" Full HD – Intel Core i7-12650H, 8GB RAM, SSD 256GB, Linux Gutta",
+      "categoria": "Notebooks",
+      "preco": 2896.75,
+      "preco_pix": null,
+      "preco_antigo": 5499,
+      "loja": "Loja oficial (vendido e entregue pela plataforma)",
+      "obs": "R$ 2.896,75 em até 10x sem juros. Com o cupom MELI3E (aplicado no pagamento) pode sair por cerca de R$ 2.856. Preço sujeito a alteração.",
+      "imagem": "img/acer-aspire5-i7-2112.jpg",
+      "link": "https://meli.la/1oCW4rs",
+      "destaque": true,
+      "atalho": 114
+    },
     {
       "titulo": "Headset Gamer Sem Fio Logitech G321 LIGHTSPEED + Bluetooth – Branco",
       "categoria": "Áudio",
