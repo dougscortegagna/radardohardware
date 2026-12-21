@@ -9,6 +9,19 @@
   },
   "ofertas": [
     {
+      "titulo": "Fone de Ouvido Sem Fio Sony Pulse Explore – Bluetooth, PS5, PC e Celular",
+      "categoria": "Áudio",
+      "preco": 899.0,
+      "preco_pix": 629.3,
+      "preco_antigo": 1208.07,
+      "loja": "KaBuM! (loja oficial)",
+      "obs": "Preço no Pix com o cupom VOLUME30 (30% OFF, aplicado no carrinho). Oferta válida enquanto durarem os estoques. Sujeito a disponibilidade do lote de cupons.",
+      "imagem": "img/sony-pulse-explore-2112.jpg",
+      "link": "https://tidd.ly/4k0H5D4",
+      "destaque": true,
+      "atalho": 115
+    },
+    {
       "titulo": "Notebook Acer Aspire 5 15,6\" Full HD – Intel Core i7-12650H, 8GB RAM, SSD 256GB, Linux Gutta",
       "categoria": "Notebooks",
       "preco": 2896.75,
