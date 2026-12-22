@@ -9,6 +9,58 @@
   },
   "ofertas": [
     {
+      "titulo": "Jogo Marvel's Spider-Man 2 – PS5 (mídia física)",
+      "categoria": "Games",
+      "preco": 165.56,
+      "preco_pix": 149.0,
+      "preco_antigo": 399.0,
+      "loja": "Magalu",
+      "obs": "Preço no Pix. Vendido e entregue pelo Magalu. Preço sujeito a alteração.",
+      "imagem": "img/spider-man-2-ps5-2212.jpg",
+      "link": "https://www.magazinevoce.com.br/magazineradarhardware/jogo-marvels-spider-man-2-playstation-5/p/237987800/ga/jgpn/?seller_id=magazineluiza",
+      "destaque": true,
+      "atalho": 116
+    },
+    {
+      "titulo": "Monitor Gamer ASUS ROG Strix XG27ACS 27\" – QHD, 180Hz, Fast IPS, USB-C",
+      "categoria": "Monitores",
+      "preco": 1199.99,
+      "preco_pix": 1139.99,
+      "preco_antigo": 2333.32,
+      "loja": "KaBuM! (loja oficial)",
+      "obs": "Preço no Pix com o cupom PRESENTE (5% OFF), que ativa na página do produto. Oferta válida enquanto durarem os estoques. Sujeito a disponibilidade do lote de cupons.",
+      "imagem": "img/asus-xg27acs-2212.jpg",
+      "link": "https://tidd.ly/3W1EOQ7",
+      "destaque": true,
+      "atalho": 117
+    },
+    {
+      "titulo": "Relógio inteligente Samsung Galaxy Watch8 40mm Bluetooth – Galaxy AI (Grafite)",
+      "categoria": "Celulares",
+      "preco": 1034.98,
+      "preco_pix": null,
+      "preco_antigo": 2707.0,
+      "loja": "Samsung (loja oficial)",
+      "obs": "Loja oficial Samsung, enviado pelo Full. Preço sujeito a alteração.",
+      "imagem": "img/galaxy-watch8-2212.jpg",
+      "link": "https://meli.la/2ccdXwL",
+      "destaque": true,
+      "atalho": 74
+    },
+    {
+      "titulo": "Borderlands 4 – PS5 (mídia física)",
+      "categoria": "Games",
+      "preco": 379.9,
+      "preco_pix": 189.95,
+      "preco_antigo": 422.11,
+      "loja": "KaBuM!",
+      "obs": "Preço no Pix com o cupom GARANTEJA (50% OFF), que ativa na página do produto. Oferta válida enquanto durarem os estoques. Sujeito a disponibilidade do lote de cupons.",
+      "imagem": "https://images.kabum.com.br/produtos/fotos/908152/jogo-borderlands-4-ps5-tt000265ps5_1753820727_gg.jpg",
+      "link": "https://tidd.ly/4jsyme2",
+      "destaque": true,
+      "atalho": 62
+    },
+    {
       "titulo": "Fone de Ouvido Sem Fio Sony Pulse Explore – Bluetooth, PS5, PC e Celular",
       "categoria": "Áudio",
       "preco": 899.0,
@@ -301,19 +353,6 @@
       "atalho": 75
     },
     {
-      "titulo": "Relógio inteligente Samsung Galaxy Watch8 40mm Bluetooth (grafite)",
-      "categoria": "Celulares",
-      "preco": 1034.0,
-      "preco_pix": null,
-      "preco_antigo": 2707.0,
-      "loja": "Samsung (loja oficial)",
-      "obs": "Preço na loja oficial da Samsung. Preço sujeito a alteração.",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_2X_783024-MLA110125232386_042026-F.webp",
-      "link": "https://meli.la/2ccdXwL",
-      "destaque": true,
-      "atalho": 74
-    },
-    {
       "titulo": "Placa de Vídeo ASUS Prime RX 9070 XT OC 16GB GDDR6",
       "categoria": "Placas de Vídeo",
       "preco": 8299.99,
@@ -325,19 +364,6 @@
       "link": "https://tidd.ly/4k4slo6",
       "destaque": true,
       "atalho": 70
-    },
-    {
-      "titulo": "Borderlands 4 – PS5 (mídia física)",
-      "categoria": "Games",
-      "preco": 379.9,
-      "preco_pix": 189.95,
-      "preco_antigo": 422.11,
-      "loja": "KaBuM!",
-      "obs": "Preço no Pix com o cupom GARANTEJA (50% OFF), que ativa na página do produto. Oferta válida enquanto durarem os estoques. Sujeito a disponibilidade do lote de cupons.",
-      "imagem": "https://images.kabum.com.br/produtos/fotos/908152/jogo-borderlands-4-ps5-tt000265ps5_1753820727_gg.jpg",
-      "link": "https://tidd.ly/4jsyme2",
-      "destaque": true,
-      "atalho": 62
     },
     {
       "titulo": "Processador Intel Core Ultra 5 225F – 10 núcleos, até 4.9GHz, LGA 1851",
