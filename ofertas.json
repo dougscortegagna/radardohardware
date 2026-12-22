@@ -9,6 +9,19 @@
   },
   "ofertas": [
     {
+      "titulo": "Bundle Nintendo Switch 2 + Nintendo Switch Sports Resort + 3 meses de Nintendo Switch Online",
+      "categoria": "Games",
+      "preco": 3599.0,
+      "preco_pix": null,
+      "preco_antigo": null,
+      "loja": "Amazon",
+      "obs": "Preço no Pix. Já vem com o jogo Switch Sports Resort (R$ 279,90 na loja da Nintendo). Vendido e entregue pela Amazon, frete grátis. Preço sujeito a alteração.",
+      "imagem": "img/switch2-amazon-2212.jpg",
+      "link": "https://link.amazon/B0dJ3fABI",
+      "destaque": true,
+      "atalho": 118
+    },
+    {
       "titulo": "Jogo Marvel's Spider-Man 2 – PS5 (mídia física)",
       "categoria": "Games",
       "preco": 165.56,
