@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-12-21",
+  "atualizado": "2026-12-22",
   "links": {
     "whatsapp": "https://chat.whatsapp.com/CHeaeWX6i3b5tLQquJDWIB",
     "telegram": "https://t.me/radardohardware",
@@ -22,19 +22,6 @@
       "atalho": 115
     },
     {
-      "titulo": "Notebook Acer Aspire 5 15,6\" Full HD – Intel Core i7-12650H, 8GB RAM, SSD 256GB, Linux Gutta",
-      "categoria": "Notebooks",
-      "preco": 2896.75,
-      "preco_pix": null,
-      "preco_antigo": 5499,
-      "loja": "Loja oficial (vendido e entregue pela plataforma)",
-      "obs": "R$ 2.896,75 em até 10x sem juros. Com o cupom MELI3E (aplicado no pagamento) pode sair por cerca de R$ 2.856. Preço sujeito a alteração.",
-      "imagem": "img/acer-aspire5-i7-2112.jpg",
-      "link": "https://meli.la/1oCW4rs",
-      "destaque": true,
-      "atalho": 114
-    },
-    {
       "titulo": "Headset Gamer Sem Fio Logitech G321 LIGHTSPEED + Bluetooth – Branco",
       "categoria": "Áudio",
       "preco": 359.9,
@@ -50,9 +37,9 @@
     {
       "titulo": "Headset Gamer Infantil Sem Fio HyperX Cloud Mini (Bluetooth, limitador de volume)",
       "categoria": "Áudio",
-      "preco": 69.99,
-      "preco_pix": 62.99,
-      "preco_antigo": 352.93,
+      "preco": 55.99,
+      "preco_pix": 50.39,
+      "preco_antigo": 305.76,
       "loja": "KaBuM!",
       "obs": "Preço no Pix com o cupom HYPERX10 (10% OFF), que ativa na página do produto. Oferta válida enquanto durarem os estoques. Sujeito a disponibilidade do lote de cupons.",
       "imagem": "img/hyperx-cloud-mini-2112.jpg",
@@ -76,50 +63,14 @@
     {
       "titulo": "Bundle Nintendo Switch 2 256GB + Nintendo Switch Sports Resort + 3 meses de Switch Online",
       "categoria": "Games",
-      "preco": 3999.0,
-      "preco_pix": 3699.0,
+      "preco": 4209.47,
+      "preco_pix": 3999.0,
       "loja": "Magalu",
-      "obs": "Preço com o cupom INFLU300 (R$ 300 OFF), aplicado no app do Magalu. Sem cupom: R$ 3.999 no Pix. Oferta válida enquanto durarem os estoques.",
+      "obs": "Preço no Pix. Cupons do app do Magalu podem baixar mais. Preço sujeito a alteração.",
       "imagem": "img/kabum-sw2-1812.jpg",
       "link": "https://www.magazinevoce.com.br/magazineradarhardware/nintendo-switch-2-2026-256gb-2-controles-joy-con-preto-bundle-nintendo-switch-sports-resort/p/242951600/ga/cns2/?seller_id=magazineluiza",
       "destaque": true,
       "atalho": 110
-    },
-    {
-      "titulo": "EA Sports FC 26 – PS5",
-      "categoria": "Games",
-      "preco": 352.47,
-      "preco_pix": 193.86,
-      "preco_antigo": 352.47,
-      "loja": "KaBuM!",
-      "obs": "Preço no Pix com o cupom TAIMPEDIDO (45% OFF), que ativa na página do produto. Oferta válida enquanto durarem os estoques. Sujeito a disponibilidade do lote de cupons.",
-      "imagem": "img/kabum-fc26-1812.jpg",
-      "link": "https://tidd.ly/4B4IakA",
-      "destaque": true,
-      "atalho": 108
-    },
-    {
-      "titulo": "God of War: Laufey – PS5 (mídia física, pré-venda)",
-      "categoria": "Games",
-      "preco": 278.3,
-      "preco_antigo": 371.07,
-      "loja": "KaBuM!",
-      "obs": "Preço no Pix com o cupom CHAMAOPAI (25% OFF). Pré-venda: envio a partir de 20/05/2027. Oferta válida enquanto durarem os estoques. Sujeito a disponibilidade do lote de cupons.",
-      "imagem": "img/god-of-war-laufey-ps5.jpg",
-      "link": "https://tidd.ly/4gh02R1",
-      "destaque": false,
-      "atalho": 106
-    },
-    {
-      "titulo": "Pen Drive Kingston DataTraveler 70 128GB USB-C 3.2",
-      "categoria": "Armazenamento",
-      "preco": 102.64,
-      "preco_antigo": 117.64,
-      "loja": "KaBuM! (loja oficial)",
-      "obs": "Preço com cupom de 12% que ativa na página do produto. Também em 4x sem juros. Preço sujeito a alteração.",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_699119-MLB121645772480_122026-O.webp",
-      "link": "https://meli.la/1TeEmSi",
-      "destaque": false
     },
     {
       "titulo": "Processador AMD Ryzen 7 7800X3D – 8 núcleos, 16 threads, cache 104MB, AM5",
@@ -165,12 +116,12 @@
       "preco": 3554.44,
       "preco_antigo": 6099.0,
       "loja": "Vikings (loja oficial)",
-      "obs": "Preço no Pix. Com o cupom VALEPROMOS (aplicado no pagamento) sai R$ 3.109. Preço sujeito a alteração.",
+      "obs": "Preço no Pix. Preço sujeito a alteração.",
       "imagem": "https://http2.mlstatic.com/D_NQ_NP_2X_742870-MLA117084431609_092026-F.webp",
       "link": "https://meli.la/2EXuNRF",
       "destaque": true,
       "atalho": 101,
-      "preco_pix": 3199.0
+      "preco_pix": 2999.0
     },
     {
       "titulo": "Fone Bluetooth soundcore P20i da Anker – BT 5.3, 30h de bateria, IPX5",
@@ -188,7 +139,7 @@
     {
       "titulo": "Mouse Gamer sem fio Logitech G305 LIGHTSPEED 12.000 DPI – Azul",
       "categoria": "Periféricos",
-      "preco": 152.99,
+      "preco": 163.21,
       "preco_antigo": 299.9,
       "loja": "Logitech G (loja oficial)",
       "obs": "Preço no Pix.",
@@ -196,7 +147,7 @@
       "link": "https://meli.la/2pXsHDp",
       "destaque": true,
       "atalho": 97,
-      "preco_pix": 152.99
+      "preco_pix": 163.21
     },
     {
       "titulo": "Fonte XPG Kyber 750W 80 Plus Gold, PFC Ativo (KYBER750G-BKCBR)",
@@ -252,7 +203,7 @@
       "preco": 536.64,
       "preco_antigo": 799.0,
       "loja": "Gigabyte (loja oficial)",
-      "obs": "Loja oficial da marca. Com o cupom MELI8R (R$ 40 OFF acima de R$ 399, aplicado no pagamento) sai R$ 496,64.",
+      "obs": "Loja oficial da Gigabyte. Preço sujeito a alteração.",
       "imagem": "https://http2.mlstatic.com/D_NQ_NP_872401-MLA113528429319_062026-O.webp",
       "link": "https://meli.la/2roMhMg",
       "destaque": false,
@@ -300,11 +251,11 @@
     {
       "titulo": "Monitor Gamer Samsung Odyssey G5 32\" Curvo QHD 165Hz 1ms (LS32CG552)",
       "categoria": "Monitores",
-      "preco": 1120.88,
-      "preco_pix": 1087.25,
+      "preco": 1220.0,
+      "preco_pix": null,
       "preco_antigo": 1699.0,
       "loja": "Samsung (loja oficial)",
-      "obs": "Preço no Pix. Preço sujeito a alteração.",
+      "obs": "Preço no Pix na loja oficial da Samsung. Preço sujeito a alteração.",
       "imagem": "https://http2.mlstatic.com/D_NQ_NP_2X_987462-MLA99509630578_112025-F.webp",
       "link": "https://meli.la/1rr9jHr",
       "destaque": true,
@@ -352,8 +303,8 @@
     {
       "titulo": "Relógio inteligente Samsung Galaxy Watch8 40mm Bluetooth (grafite)",
       "categoria": "Celulares",
-      "preco": 1199.0,
-      "preco_pix": 1199.0,
+      "preco": 1034.0,
+      "preco_pix": null,
       "preco_antigo": 2707.0,
       "loja": "Samsung (loja oficial)",
       "obs": "Preço na loja oficial da Samsung. Preço sujeito a alteração.",
@@ -365,8 +316,8 @@
     {
       "titulo": "Placa de Vídeo ASUS Prime RX 9070 XT OC 16GB GDDR6",
       "categoria": "Placas de Vídeo",
-      "preco": 8099.99,
-      "preco_pix": 7289.99,
+      "preco": 8299.99,
+      "preco_pix": 7469.99,
       "preco_antigo": 9411.75,
       "loja": "KaBuM!",
       "obs": "Preço no Pix com o cupom ZAFADINHO10 (10% OFF), que ativa na página. Oferta válida enquanto durarem os estoques. Sujeito a disponibilidade do lote de cupons.",
@@ -379,10 +330,10 @@
       "titulo": "Borderlands 4 – PS5 (mídia física)",
       "categoria": "Games",
       "preco": 379.9,
-      "preco_pix": 265.93,
+      "preco_pix": 189.95,
       "preco_antigo": 422.11,
       "loja": "KaBuM!",
-      "obs": "Preço no Pix com o cupom RECEBA (30% OFF), que ativa na página do produto. Oferta válida enquanto durarem os estoques. Sujeito a disponibilidade do lote de cupons.",
+      "obs": "Preço no Pix com o cupom GARANTEJA (50% OFF), que ativa na página do produto. Oferta válida enquanto durarem os estoques. Sujeito a disponibilidade do lote de cupons.",
       "imagem": "https://images.kabum.com.br/produtos/fotos/908152/jogo-borderlands-4-ps5-tt000265ps5_1753820727_gg.jpg",
       "link": "https://tidd.ly/4jsyme2",
       "destaque": true,
@@ -533,15 +484,15 @@
     {
       "titulo": "Monitor Gamer Samsung Odyssey OLED G5 27\" QHD 180Hz 0,03ms",
       "categoria": "Monitores",
-      "preco": 2949.0,
+      "preco": 3349.0,
       "preco_antigo": 3222.0,
       "loja": "Samsung (loja oficial)",
-      "obs": "Preço no Pix com o cupom do anúncio.",
+      "obs": "Preço no Pix na loja oficial da Samsung. Preço sujeito a alteração.",
       "imagem": "https://http2.mlstatic.com/D_NQ_NP_874400-MLA106481154366_022026-O.webp",
       "link": "https://meli.la/1iZWzdQ",
       "destaque": true,
       "atalho": 4,
-      "preco_pix": 3134.0
+      "preco_pix": 3181.0
     },
     {
       "titulo": "GTA V – PS5 (mídia física)",
