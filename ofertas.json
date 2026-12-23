@@ -9,6 +9,32 @@
   },
   "ofertas": [
     {
+      "titulo": "Relógio inteligente Samsung Galaxy Watch8 44mm Bluetooth (Branco)",
+      "categoria": "Celulares",
+      "preco": 1399.0,
+      "preco_pix": 1259.1,
+      "preco_antigo": 3199.0,
+      "loja": "Magalu",
+      "obs": "Preço no Pix. Com o cupom RELOGIO300 (R$ 300 OFF, colar na revisão do pedido) sai por menos de R$ 1.000. Vendido e entregue pelo Magalu. Preço sujeito a alteração.",
+      "imagem": "img/galaxy-watch8-44-2312.jpg",
+      "link": "https://www.magazinevoce.com.br/magazineradarhardware/smartwatch-samsung-galaxy-watch8-44mm-branco-32gb-bluetooth/p/240352100/te/gaw8/?seller_id=magazineluiza",
+      "destaque": true,
+      "atalho": 119
+    },
+    {
+      "titulo": "Celular Samsung Galaxy S26 5G 256GB, 12GB RAM, Galaxy AI (preto)",
+      "categoria": "Celulares",
+      "preco": 4077.32,
+      "preco_pix": null,
+      "preco_antigo": 7799.0,
+      "loja": "Samsung (loja oficial)",
+      "obs": "Preço no Pix na loja oficial Samsung. Preço sujeito a alteração.",
+      "imagem": "img/galaxy-s26-2312.jpg",
+      "link": "https://meli.la/13pgrwy",
+      "destaque": true,
+      "atalho": 90
+    },
+    {
       "titulo": "Bundle Nintendo Switch 2 + Nintendo Switch Sports Resort + 3 meses de Nintendo Switch Online",
       "categoria": "Games",
       "preco": 3599.0,
@@ -260,19 +286,6 @@
       "link": "https://meli.la/2roMhMg",
       "destaque": false,
       "atalho": 96
-    },
-    {
-      "titulo": "Celular Samsung Galaxy S26 5G 256GB, 12GB RAM, Galaxy AI (preto)",
-      "categoria": "Celulares",
-      "preco": 4666.0,
-      "preco_pix": 4077.0,
-      "preco_antigo": 7799.0,
-      "loja": "Samsung (loja oficial)",
-      "obs": "Preço no Pix. Preço sujeito a alteração.",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_2X_972064-MLA121310166532_122026-F.webp",
-      "link": "https://meli.la/13pgrwy",
-      "destaque": true,
-      "atalho": 90
     },
     {
       "titulo": "Controle Sem Fio Sony DualSense PS5 Midnight Black",
