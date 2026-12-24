@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-12-23",
+  "atualizado": "2026-12-24T11:45-03:00",
   "links": {
     "whatsapp": "https://chat.whatsapp.com/CHeaeWX6i3b5tLQquJDWIB",
     "telegram": "https://t.me/radardohardware",
@@ -8,6 +8,45 @@
     "x": "https://x.com/radardohardware"
   },
   "ofertas": [
+    {
+      "titulo": "Samsung Galaxy S25 5G 256GB, 12GB RAM, Galaxy AI – Prata",
+      "categoria": "Celulares",
+      "preco": 3499.0,
+      "preco_pix": 3324.05,
+      "preco_antigo": null,
+      "loja": "KaBuM! (vendido e entregue pelo Magalu)",
+      "obs": "Preço no Pix com o cupom MAGA5OFF (5% OFF), que ativa na página do produto. Oferta válida enquanto durarem os estoques. Sujeito a disponibilidade do lote de cupons.",
+      "imagem": "img/galaxy-s25-2412.jpg",
+      "link": "https://tidd.ly/4ALQmFM",
+      "destaque": true,
+      "atalho": 31
+    },
+    {
+      "titulo": "Processador Intel Core Ultra 5 245KF – 14 núcleos, até 5.2GHz, LGA 1851",
+      "categoria": "Processadores",
+      "preco": 799.99,
+      "preco_pix": 799.99,
+      "preco_antigo": 1882.34,
+      "loja": "KaBuM!",
+      "obs": "Preço direto, sem cupom. Oferta válida enquanto durarem os estoques. Sujeito a disponibilidade do lote de cupons.",
+      "imagem": "img/core-ultra5-245kf-2412.jpg",
+      "link": "https://tidd.ly/4jYLJTG",
+      "destaque": true,
+      "atalho": 120
+    },
+    {
+      "titulo": "Headset Gamer HyperX Cloud III – DTS, drivers 53mm, PC, PS5, Xbox e Switch",
+      "categoria": "Áudio",
+      "preco": 399.99,
+      "preco_pix": 359.99,
+      "preco_antigo": 559.99,
+      "loja": "KaBuM!",
+      "obs": "Preço no Pix com o cupom HYPERX10 (10% OFF), que ativa na página do produto. Oferta válida enquanto durarem os estoques. Sujeito a disponibilidade do lote de cupons.",
+      "imagem": "img/hyperx-cloud3-2412.jpg",
+      "link": "https://tidd.ly/3W5zTh5",
+      "destaque": true,
+      "atalho": 121
+    },
     {
       "titulo": "Relógio inteligente Samsung Galaxy Watch8 44mm Bluetooth (Branco)",
       "categoria": "Celulares",
@@ -61,19 +100,6 @@
       "atalho": 116
     },
     {
-      "titulo": "Monitor Gamer ASUS ROG Strix XG27ACS 27\" – QHD, 180Hz, Fast IPS, USB-C",
-      "categoria": "Monitores",
-      "preco": 1199.99,
-      "preco_pix": 1139.99,
-      "preco_antigo": 2333.32,
-      "loja": "KaBuM! (loja oficial)",
-      "obs": "Preço no Pix com o cupom PRESENTE (5% OFF), que ativa na página do produto. Oferta válida enquanto durarem os estoques. Sujeito a disponibilidade do lote de cupons.",
-      "imagem": "img/asus-xg27acs-2212.jpg",
-      "link": "https://tidd.ly/3W1EOQ7",
-      "destaque": true,
-      "atalho": 117
-    },
-    {
       "titulo": "Relógio inteligente Samsung Galaxy Watch8 40mm Bluetooth – Galaxy AI (Grafite)",
       "categoria": "Celulares",
       "preco": 1035.0,
@@ -90,27 +116,14 @@
       "titulo": "Borderlands 4 – PS5 (mídia física)",
       "categoria": "Games",
       "preco": 379.9,
-      "preco_pix": 189.95,
+      "preco_pix": 227.94,
       "preco_antigo": 422.11,
       "loja": "KaBuM!",
-      "obs": "Preço no Pix com o cupom GARANTEJA (50% OFF), que ativa na página do produto. Oferta válida enquanto durarem os estoques. Sujeito a disponibilidade do lote de cupons.",
+      "obs": "Preço no Pix com o cupom BOTAFORA (40% OFF), que ativa na página do produto. Oferta válida enquanto durarem os estoques. Sujeito a disponibilidade do lote de cupons.",
       "imagem": "https://images.kabum.com.br/produtos/fotos/908152/jogo-borderlands-4-ps5-tt000265ps5_1753820727_gg.jpg",
       "link": "https://tidd.ly/4jsyme2",
       "destaque": true,
       "atalho": 62
-    },
-    {
-      "titulo": "Fone de Ouvido Sem Fio Sony Pulse Explore – Bluetooth, PS5, PC e Celular",
-      "categoria": "Áudio",
-      "preco": 899.0,
-      "preco_pix": 629.3,
-      "preco_antigo": 1208.07,
-      "loja": "KaBuM! (loja oficial)",
-      "obs": "Preço no Pix com o cupom PEGAAGORA (30% OFF), que ativa na página do produto. Oferta válida enquanto durarem os estoques. Sujeito a disponibilidade do lote de cupons.",
-      "imagem": "img/sony-pulse-explore-2112.jpg",
-      "link": "https://tidd.ly/4k0H5D4",
-      "destaque": true,
-      "atalho": 115
     },
     {
       "titulo": "Headset Gamer Sem Fio Logitech G321 LIGHTSPEED + Bluetooth – Branco",
@@ -369,10 +382,10 @@
       "titulo": "Placa de Vídeo ASUS Prime RX 9070 XT OC 16GB GDDR6",
       "categoria": "Placas de Vídeo",
       "preco": 8299.99,
-      "preco_pix": 7469.99,
+      "preco_pix": 7303.99,
       "preco_antigo": 9411.75,
       "loja": "KaBuM!",
-      "obs": "Preço no Pix com o cupom ZAFADINHO10 (10% OFF), que ativa na página. Oferta válida enquanto durarem os estoques. Sujeito a disponibilidade do lote de cupons.",
+      "obs": "Preço no Pix com o cupom NATALZF12 (12% OFF), que ativa na página. Oferta válida enquanto durarem os estoques. Sujeito a disponibilidade do lote de cupons.",
       "imagem": "https://images.kabum.com.br/produtos/fotos/690385/placa-de-video-asus-prime-rx9070xt-o16g-90yv0l71-m0na00_1741002073_gg.jpg",
       "link": "https://tidd.ly/4k4slo6",
       "destaque": true,
@@ -468,19 +481,6 @@
       "link": "https://www.amazon.com.br/dp/B0DJHH51X9?tag=radardohard04-20",
       "destaque": true,
       "atalho": 35
-    },
-    {
-      "titulo": "Samsung Galaxy S25 5G 256GB 12GB RAM – Prata",
-      "categoria": "Celulares",
-      "preco": 3499.0,
-      "preco_antigo": 0,
-      "loja": "Amazon",
-      "obs": "Preço com o cupom SAMSUNG200 (R$ 200 OFF, resgate na página do produto). Vendido e entregue pela Amazon.",
-      "imagem": "https://m.media-amazon.com/images/I/61ypIBTp6vL._AC_SL1000_.jpg",
-      "link": "https://link.amazon/B04sp71Vx",
-      "destaque": true,
-      "preco_pix": 3299.0,
-      "atalho": 31
     },
     {
       "titulo": "Monitor Gamer Dell 27\" Full HD 240Hz IPS 0,5ms (SE2726HG)",
