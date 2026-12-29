@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-12-24T11:45-03:00",
+  "atualizado": "2026-12-29T09:15-03:00",
   "links": {
     "whatsapp": "https://chat.whatsapp.com/CHeaeWX6i3b5tLQquJDWIB",
     "telegram": "https://t.me/radardohardware",
@@ -8,6 +8,45 @@
     "x": "https://x.com/radardohardware"
   },
   "ofertas": [
+    {
+      "titulo": "Notebook Acer Aspire Go 15 – Core i5 13ª geração, 8GB DDR5, SSD 512GB, 15,6\" Full HD, Windows 11",
+      "categoria": "Notebooks",
+      "preco": 4299.99,
+      "preco_pix": 3224.99,
+      "preco_antigo": 5198.0,
+      "loja": "Loja oficial (vendido e entregue)",
+      "obs": "Preço no Pix. Em até 10x de R$ 430 sem juros no cartão.",
+      "imagem": "img/acer-aspire-go15-i5-2912.jpg",
+      "link": "https://meli.la/1LTF5p3",
+      "destaque": true,
+      "atalho": 122
+    },
+    {
+      "titulo": "Notebook Lenovo IdeaPad Slim 3 – Ryzen 7 8840HS, Radeon 780M, 8GB, SSD 512GB, 15,3\" FHD",
+      "categoria": "Notebooks",
+      "preco": 4399.99,
+      "preco_pix": 3739.99,
+      "preco_antigo": 8234.12,
+      "loja": "KaBuM!",
+      "obs": "Preço no Pix com o cupom FIMDEANO15 (15% OFF), que ativa na página do produto. Oferta válida enquanto durarem os estoques. Sujeito a disponibilidade do lote de cupons.",
+      "imagem": "img/lenovo-ideapad-slim3-r7-2912.jpg",
+      "link": "https://tidd.ly/3XXxcio",
+      "destaque": true,
+      "atalho": 123
+    },
+    {
+      "titulo": "Mouse Gamer sem fio Husky Cold Blood – PixArt 3950, 8000Hz, tri-mode",
+      "categoria": "Periféricos",
+      "preco": 249.99,
+      "preco_pix": 249.99,
+      "preco_antigo": 459.99,
+      "loja": "KaBuM!",
+      "obs": "Preço direto, sem cupom. Oferta válida enquanto durarem os estoques.",
+      "imagem": "img/husky-cold-blood-2912.jpg",
+      "link": "https://tidd.ly/4aly5nE",
+      "destaque": true,
+      "atalho": 124
+    },
     {
       "titulo": "Samsung Galaxy S25 5G 256GB, 12GB RAM, Galaxy AI – Prata",
       "categoria": "Celulares",
@@ -63,7 +102,7 @@
     {
       "titulo": "Celular Samsung Galaxy S26 5G 256GB, 12GB RAM, Galaxy AI (preto)",
       "categoria": "Celulares",
-      "preco": 4077.32,
+      "preco": 4060.08,
       "preco_pix": null,
       "preco_antigo": 7799.0,
       "loja": "Samsung (loja oficial)",
@@ -102,7 +141,7 @@
     {
       "titulo": "Relógio inteligente Samsung Galaxy Watch8 40mm Bluetooth – Galaxy AI (Grafite)",
       "categoria": "Celulares",
-      "preco": 1035.0,
+      "preco": 1027.35,
       "preco_pix": null,
       "preco_antigo": 2707.0,
       "loja": "Samsung (loja oficial)",
@@ -116,27 +155,14 @@
       "titulo": "Borderlands 4 – PS5 (mídia física)",
       "categoria": "Games",
       "preco": 379.9,
-      "preco_pix": 227.94,
+      "preco_pix": 189.95,
       "preco_antigo": 422.11,
       "loja": "KaBuM!",
-      "obs": "Preço no Pix com o cupom BOTAFORA (40% OFF), que ativa na página do produto. Oferta válida enquanto durarem os estoques. Sujeito a disponibilidade do lote de cupons.",
+      "obs": "Preço no Pix com o cupom GARANTEJA (50% OFF), que ativa na página do produto. Oferta válida enquanto durarem os estoques. Sujeito a disponibilidade do lote de cupons.",
       "imagem": "https://images.kabum.com.br/produtos/fotos/908152/jogo-borderlands-4-ps5-tt000265ps5_1753820727_gg.jpg",
       "link": "https://tidd.ly/4jsyme2",
       "destaque": true,
       "atalho": 62
-    },
-    {
-      "titulo": "Headset Gamer Sem Fio Logitech G321 LIGHTSPEED + Bluetooth – Branco",
-      "categoria": "Áudio",
-      "preco": 359.9,
-      "preco_pix": 305.91,
-      "preco_antigo": 449.9,
-      "loja": "Logitech G (loja oficial)",
-      "obs": "Preço no Pix. Ou R$ 359,90 em 7x sem juros. Preço sujeito a alteração.",
-      "imagem": "img/logitech-g321-2112.jpg",
-      "link": "https://meli.la/2Wf26fz",
-      "destaque": true,
-      "atalho": 111
     },
     {
       "titulo": "Headset Gamer Infantil Sem Fio HyperX Cloud Mini (Bluetooth, limitador de volume)",
@@ -155,10 +181,10 @@
       "titulo": "Teclado Mecânico Gamer HyperX Alloy MKW100 – RGB, Switch Red, Full Size",
       "categoria": "Periféricos",
       "preco": 189.99,
-      "preco_pix": 176.69,
+      "preco_pix": 189.99,
       "preco_antigo": 333.32,
       "loja": "KaBuM!",
-      "obs": "Preço no Pix com o cupom ACHADINHO (7% OFF), que ativa na página do produto. Oferta válida enquanto durarem os estoques. Sujeito a disponibilidade do lote de cupons.",
+      "obs": "Preço no Pix. Oferta válida enquanto durarem os estoques.",
       "imagem": "img/hyperx-alloy-mkw100-2112.jpg",
       "link": "https://tidd.ly/4DbyNky",
       "destaque": true,
@@ -228,19 +254,6 @@
       "preco_pix": 96.0
     },
     {
-      "titulo": "Mouse Gamer sem fio Logitech G305 LIGHTSPEED 12.000 DPI – Azul",
-      "categoria": "Periféricos",
-      "preco": 163.21,
-      "preco_antigo": 299.9,
-      "loja": "Logitech G (loja oficial)",
-      "obs": "Preço no Pix.",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_2X_687610-MLA87913707669_072025-F.webp",
-      "link": "https://meli.la/2pXsHDp",
-      "destaque": true,
-      "atalho": 97,
-      "preco_pix": 163.21
-    },
-    {
       "titulo": "Fonte XPG Kyber 750W 80 Plus Gold, PFC Ativo (KYBER750G-BKCBR)",
       "categoria": "Fontes",
       "preco": 388.9,
@@ -289,18 +302,6 @@
       "preco_pix": 1397.53
     },
     {
-      "titulo": "Monitor Gigabyte GS24F14 23,8\" Full HD IPS 144Hz 1ms",
-      "categoria": "Monitores",
-      "preco": 536.64,
-      "preco_antigo": 799.0,
-      "loja": "Gigabyte (loja oficial)",
-      "obs": "Loja oficial da Gigabyte. Preço sujeito a alteração.",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_872401-MLA113528429319_062026-O.webp",
-      "link": "https://meli.la/2roMhMg",
-      "destaque": false,
-      "atalho": 96
-    },
-    {
       "titulo": "Controle Sem Fio Sony DualSense PS5 Midnight Black",
       "categoria": "Games",
       "preco": 399.0,
@@ -329,7 +330,7 @@
     {
       "titulo": "Monitor Gamer Samsung Odyssey G5 32\" Curvo QHD 165Hz 1ms (LS32CG552)",
       "categoria": "Monitores",
-      "preco": 1220.0,
+      "preco": 1179.46,
       "preco_pix": null,
       "preco_antigo": 1699.0,
       "loja": "Samsung (loja oficial)",
@@ -385,7 +386,7 @@
       "preco_pix": 7303.99,
       "preco_antigo": 9411.75,
       "loja": "KaBuM!",
-      "obs": "Preço no Pix com o cupom NATALZF12 (12% OFF), que ativa na página. Oferta válida enquanto durarem os estoques. Sujeito a disponibilidade do lote de cupons.",
+      "obs": "Preço no Pix com o cupom ZAFANOVO12 (12% OFF), que ativa na página. Oferta válida enquanto durarem os estoques. Sujeito a disponibilidade do lote de cupons.",
       "imagem": "https://images.kabum.com.br/produtos/fotos/690385/placa-de-video-asus-prime-rx9070xt-o16g-90yv0l71-m0na00_1741002073_gg.jpg",
       "link": "https://tidd.ly/4k4slo6",
       "destaque": true,
@@ -519,19 +520,6 @@
       "link": "https://tidd.ly/4jl27wd",
       "destaque": false,
       "atalho": 21
-    },
-    {
-      "titulo": "Monitor Gamer Samsung Odyssey OLED G5 27\" QHD 180Hz 0,03ms",
-      "categoria": "Monitores",
-      "preco": 3349.0,
-      "preco_antigo": 3222.0,
-      "loja": "Samsung (loja oficial)",
-      "obs": "Preço no Pix na loja oficial da Samsung. Preço sujeito a alteração.",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_874400-MLA106481154366_022026-O.webp",
-      "link": "https://meli.la/1iZWzdQ",
-      "destaque": true,
-      "atalho": 4,
-      "preco_pix": 3181.0
     },
     {
       "titulo": "GTA V – PS5 (mídia física)",
