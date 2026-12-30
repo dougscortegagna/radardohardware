@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-12-29T09:26-03:00",
+  "atualizado": "2026-12-30T10:10-03:00",
   "links": {
     "whatsapp": "https://chat.whatsapp.com/CHeaeWX6i3b5tLQquJDWIB",
     "telegram": "https://t.me/radardohardware",
@@ -8,6 +8,81 @@
     "x": "https://x.com/radardohardware"
   },
   "ofertas": [
+    {
+      "titulo": "Placa de Vídeo Inno3D RTX 5060 Ti Twin X2 OC White 8GB GDDR7, DLSS 4",
+      "categoria": "Placas de Vídeo",
+      "preco": 4999.99,
+      "preco_pix": 3871.99,
+      "preco_antigo": 5681.81,
+      "loja": "KaBuM!",
+      "obs": "Preço no Pix com o cupom ZAFANOVO12 (12% OFF), que ativa na página do produto. Oferta válida enquanto durarem os estoques. Sujeito a disponibilidade do lote de cupons.",
+      "imagem": "https://images.kabum.com.br/produtos/fotos/770095/placa-de-video-inno3d-rtx5060ti-twin-x2-oc-white-geforce-nvidia-8gb-128bits-dlss-4-n506t2-08d7x-193075w_1745328507_gg.jpg",
+      "link": "https://tidd.ly/4kcoofV",
+      "destaque": true,
+      "atalho": 126
+    },
+    {
+      "titulo": "Processador AMD Ryzen 5 5500 – 6 núcleos, 12 threads, até 4.2GHz, AM4",
+      "categoria": "Processadores",
+      "preco": 705.87,
+      "preco_pix": 599.99,
+      "preco_antigo": 1119.18,
+      "loja": "KaBuM!",
+      "obs": "Preço no Pix, sem cupom. Oferta válida enquanto durarem os estoques.",
+      "imagem": "https://images.kabum.com.br/produtos/fotos/320799/processador-amd-ryzen-5-5500-cache-19mb-3-7ghz-4-2ghz-max-turbo-am4-100-100000457box_1647636796_gg.jpg",
+      "link": "https://tidd.ly/4fUXwzW",
+      "destaque": true,
+      "atalho": 127
+    },
+    {
+      "titulo": "Placa-Mãe ASUS Prime A620AM-K (AM5, DDR5, mATX)",
+      "categoria": "Hardware",
+      "preco": 411.72,
+      "preco_pix": 349.99,
+      "preco_antigo": 662.9,
+      "loja": "Terabyte",
+      "obs": "Preço à vista no Pix. Oferta válida enquanto durarem os estoques.",
+      "imagem": "https://img.terabyteshop.com.br/produto/m/placa-mae-asus-prime-a620am-k-chipset-a620-amd-am5-matx-ddr5-90mb1gx0-m0eay0_272386.jpg",
+      "link": "https://www.terabyteshop.com.br/produto/42230/placa-mae-asus-prime-a620am-k-chipset-a620-amd-am5-matx-ddr5-90mb1gx0-m0eay0?p=244445&pl=117255",
+      "destaque": true,
+      "atalho": 128
+    },
+    {
+      "titulo": "Headset Gamer Razer BlackShark V2 X – drivers 50mm, 3.5mm (preto)",
+      "categoria": "Áudio",
+      "preco": 315.78,
+      "preco_pix": 299.99,
+      "preco_antigo": 526.31,
+      "loja": "KaBuM!",
+      "obs": "Preço no Pix, sem cupom. Oferta válida enquanto durarem os estoques.",
+      "imagem": "https://images.kabum.com.br/produtos/fotos/128544/headset-gamer-razer-blackshark-v2-x-multi-platform-drivers-50mm-rz04-03240100-r3u1_1600956255_gg.jpg",
+      "link": "https://tidd.ly/4tRsvCo",
+      "destaque": true
+    },
+    {
+      "titulo": "Mouse Gamer Sem Fio Logitech G305 Lightspeed – 12.000 DPI (preto)",
+      "categoria": "Periféricos",
+      "preco": 194.31,
+      "preco_pix": 170.99,
+      "preco_antigo": 488.62,
+      "loja": "KaBuM!",
+      "obs": "Preço no Pix, sem cupom. Oferta válida enquanto durarem os estoques.",
+      "imagem": "https://images.kabum.com.br/produtos/fotos/97092/mouse-gamer-sem-fio-logitech-g305-lightspeed-12000-dpi-6-botoes-preto-910-005281_1781726494_gg.jpg",
+      "link": "https://tidd.ly/4g1s6rx",
+      "destaque": true
+    },
+    {
+      "titulo": "Water Cooler ASUS LC 360 ARGB 360mm (Intel/AMD)",
+      "categoria": "Coolers",
+      "preco": 366.66,
+      "preco_pix": 329.99,
+      "preco_antigo": 399.99,
+      "loja": "KaBuM!",
+      "obs": "Preço no Pix, sem cupom. Oferta válida enquanto durarem os estoques.",
+      "imagem": "https://images.kabum.com.br/produtos/fotos/1059784/water-cooler-asus-lc-360-argb-360mm-amd-e-intel-preto-90rc01x1-b0aay0_1795524823_gg.jpg",
+      "link": "https://tidd.ly/4g0ZsXy",
+      "destaque": true
+    },
     {
       "titulo": "Notebook Samsung Galaxy Book4 – Intel Core 5 120U, 8GB, SSD 512GB, Iris Xe, 15,6\" Full HD, Windows 11",
       "categoria": "Notebooks",
@@ -20,32 +95,6 @@
       "link": "https://link.amazon/B08mxYlnE",
       "destaque": true,
       "atalho": 125
-    },
-    {
-      "titulo": "Notebook Acer Aspire Go 15 – Core i5 13ª geração, 8GB DDR5, SSD 512GB, 15,6\" Full HD, Windows 11",
-      "categoria": "Notebooks",
-      "preco": 4299.99,
-      "preco_pix": 3224.99,
-      "preco_antigo": 5198.0,
-      "loja": "Loja oficial (vendido e entregue)",
-      "obs": "Preço no Pix. Em até 10x de R$ 430 sem juros no cartão.",
-      "imagem": "img/acer-aspire-go15-i5-2912.jpg",
-      "link": "https://meli.la/1LTF5p3",
-      "destaque": true,
-      "atalho": 122
-    },
-    {
-      "titulo": "Notebook Lenovo IdeaPad Slim 3 – Ryzen 7 8840HS, Radeon 780M, 8GB, SSD 512GB, 15,3\" FHD",
-      "categoria": "Notebooks",
-      "preco": 4399.99,
-      "preco_pix": 3739.99,
-      "preco_antigo": 8234.12,
-      "loja": "KaBuM!",
-      "obs": "Preço no Pix com o cupom FIMDEANO15 (15% OFF), que ativa na página do produto. Oferta válida enquanto durarem os estoques. Sujeito a disponibilidade do lote de cupons.",
-      "imagem": "img/lenovo-ideapad-slim3-r7-2912.jpg",
-      "link": "https://tidd.ly/3XXxcio",
-      "destaque": true,
-      "atalho": 123
     },
     {
       "titulo": "Samsung Galaxy S25 5G 256GB, 12GB RAM, Galaxy AI – Prata",
@@ -102,8 +151,8 @@
     {
       "titulo": "Celular Samsung Galaxy S26 5G 256GB, 12GB RAM, Galaxy AI (preto)",
       "categoria": "Celulares",
-      "preco": 4060.08,
-      "preco_pix": null,
+      "preco": 4530.42,
+      "preco_pix": 4077.38,
       "preco_antigo": 7799.0,
       "loja": "Samsung (loja oficial)",
       "obs": "Preço no Pix na loja oficial Samsung. Preço sujeito a alteração.",
@@ -141,7 +190,7 @@
     {
       "titulo": "Relógio inteligente Samsung Galaxy Watch8 40mm Bluetooth – Galaxy AI (Grafite)",
       "categoria": "Celulares",
-      "preco": 1027.35,
+      "preco": 1003.33,
       "preco_pix": null,
       "preco_antigo": 2707.0,
       "loja": "Samsung (loja oficial)",
@@ -203,18 +252,6 @@
       "atalho": 110
     },
     {
-      "titulo": "Processador AMD Ryzen 7 7800X3D – 8 núcleos, 16 threads, cache 104MB, AM5",
-      "categoria": "Processadores",
-      "preco": 2529.4,
-      "loja": "KaBuM!",
-      "obs": "Preço à vista no Pix. Oferta válida enquanto durarem os estoques. Sujeito a disponibilidade do lote de cupons.",
-      "imagem": "https://images.kabum.com.br/produtos/fotos/426262/processador-amd-ryzen-7-7800x3d-5-0ghz-max-turbo-cache-104mb-am5-8-nucleos-video-integrado-100-100000910wof_1680784502_gg.jpg",
-      "link": "https://tidd.ly/4BDiuvr",
-      "destaque": true,
-      "atalho": 103,
-      "preco_pix": 2149.99
-    },
-    {
       "titulo": "Fone Bluetooth soundcore Q30 da Anker – ANC, 80h de bateria, LDAC, multiponto",
       "categoria": "Áudio",
       "preco": 382.99,
@@ -230,7 +267,7 @@
     {
       "titulo": "Smartphone Motorola Edge 70 Pro 5G 256GB, 12GB RAM, tela 1.5K AMOLED 144Hz, bateria 6500 mAh, IP68/IP69",
       "categoria": "Celulares",
-      "preco": 3149.1,
+      "preco": 3499.0,
       "preco_antigo": 3776.67,
       "loja": "Loja Motorola Oficial (entregue pelo Magalu)",
       "obs": "Preço no Pix na loja oficial Motorola. Preço sujeito a alteração.",
@@ -331,7 +368,7 @@
       "titulo": "Monitor Gamer Samsung Odyssey G5 32\" Curvo QHD 165Hz 1ms (LS32CG552)",
       "categoria": "Monitores",
       "preco": 1179.46,
-      "preco_pix": null,
+      "preco_pix": 1144.08,
       "preco_antigo": 1699.0,
       "loja": "Samsung (loja oficial)",
       "obs": "Preço no Pix na loja oficial da Samsung. Preço sujeito a alteração.",
@@ -378,19 +415,6 @@
       "link": "https://link.amazon/B0fRxiddO",
       "destaque": true,
       "atalho": 75
-    },
-    {
-      "titulo": "Placa de Vídeo ASUS Prime RX 9070 XT OC 16GB GDDR6",
-      "categoria": "Placas de Vídeo",
-      "preco": 8299.99,
-      "preco_pix": 7303.99,
-      "preco_antigo": 9411.75,
-      "loja": "KaBuM!",
-      "obs": "Preço no Pix com o cupom ZAFANOVO12 (12% OFF), que ativa na página. Oferta válida enquanto durarem os estoques. Sujeito a disponibilidade do lote de cupons.",
-      "imagem": "https://images.kabum.com.br/produtos/fotos/690385/placa-de-video-asus-prime-rx9070xt-o16g-90yv0l71-m0na00_1741002073_gg.jpg",
-      "link": "https://tidd.ly/4k4slo6",
-      "destaque": true,
-      "atalho": 70
     },
     {
       "titulo": "Processador Intel Core Ultra 5 225F – 10 núcleos, até 4.9GHz, LGA 1851",
@@ -524,14 +548,14 @@
     {
       "titulo": "GTA V – PS5 (mídia física)",
       "categoria": "Games",
-      "preco": 145.47,
-      "preco_antigo": 197.43,
+      "preco": 149.96,
+      "preco_antigo": 189.83,
       "loja": "Gamer Hut (loja oficial)",
       "obs": "",
       "imagem": "https://http2.mlstatic.com/D_NQ_NP_654390-MLB51752584853_092022-O.webp",
       "link": "https://meli.la/1XPysUW",
       "destaque": false,
-      "preco_pix": 155.96
+      "preco_pix": null
     },
     {
       "titulo": "Controle GameSir T4 Nova Lite sem fio (PC, Switch, Android, iOS) – Hall Effect",
