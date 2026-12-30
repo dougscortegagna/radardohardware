@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-12-30T10:10-03:00",
+  "atualizado": "2026-12-30T10:43-03:00",
   "links": {
     "whatsapp": "https://chat.whatsapp.com/CHeaeWX6i3b5tLQquJDWIB",
     "telegram": "https://t.me/radardohardware",
@@ -8,6 +8,82 @@
     "x": "https://x.com/radardohardware"
   },
   "ofertas": [
+    {
+      "titulo": "Notebook HP 200 G2i – Intel Core 5 120U, 8GB, SSD 256GB",
+      "categoria": "Notebooks",
+      "preco": 3449.0,
+      "preco_pix": 3134.0,
+      "preco_antigo": 4968.98,
+      "loja": "HP (loja oficial)",
+      "obs": "Preço no Pix com o cupom que ativa na página do produto. Preço sujeito a alteração.",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_2X_737087-MLA115309028464_082026-F.webp",
+      "link": "https://meli.la/2M29Bmo",
+      "destaque": true,
+      "atalho": 129
+    },
+    {
+      "titulo": "Notebook ASUS Vivobook BQ301 – Core 5 Série 3, 8GB, SSD 256GB, 15,6\" Full HD, Linux",
+      "categoria": "Notebooks",
+      "preco": 3279.0,
+      "preco_pix": 3016.68,
+      "preco_antigo": 3699.0,
+      "loja": "ASUS (loja oficial)",
+      "obs": "Preço no Pix com os 2 cupons que ativam na página do produto. Vem com Linux. Preço sujeito a alteração.",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_2X_640574-MLB119048594917_102026-F-notebook-asus-vivobook-bq301-core-5-serie-3-8gb-256gb-linux.webp",
+      "link": "https://meli.la/2evFAss",
+      "destaque": true,
+      "atalho": 130
+    },
+    {
+      "titulo": "Celular Samsung Galaxy A57 5G 256GB, 8GB RAM (lilás)",
+      "categoria": "Celulares",
+      "preco": 2323.35,
+      "preco_pix": 2091.01,
+      "preco_antigo": 4299.0,
+      "loja": "Samsung (loja oficial)",
+      "obs": "Preço no Pix, sem cupom. Preço sujeito a alteração.",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_2X_953261-MLA114603178675_072026-F.webp",
+      "link": "https://meli.la/16qhYBz",
+      "destaque": true,
+      "atalho": 131
+    },
+    {
+      "titulo": "Monitor LG UltraWide 29\" IPS 100Hz HDR10 (29WQ500B)",
+      "categoria": "Monitores",
+      "preco": 999.0,
+      "preco_pix": 919.08,
+      "preco_antigo": 1549.4,
+      "loja": "LG (loja oficial)",
+      "obs": "Preço no Pix, sem cupom. Preço sujeito a alteração.",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_2X_863773-MLA96861169915_102025-F.webp",
+      "link": "https://meli.la/2g39SkZ",
+      "destaque": true,
+      "atalho": 14
+    },
+    {
+      "titulo": "Notebook HP 200 G2i – Intel Core 5 120U, 16GB DDR5, SSD 256GB, 16\", Windows 11",
+      "categoria": "Notebooks",
+      "preco": 4199.0,
+      "preco_pix": 3846.0,
+      "preco_antigo": 4754.05,
+      "loja": "HP (loja oficial)",
+      "obs": "Preço no Pix com o cupom que ativa na página do produto. Preço sujeito a alteração.",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_2X_629750-MLA115552128914_082026-F.webp",
+      "link": "https://meli.la/2TUqFkK",
+      "destaque": true
+    },
+    {
+      "titulo": "Console PlayStation 5 Edição Digital 825GB + 1 controle",
+      "categoria": "Games",
+      "preco": 4599.0,
+      "preco_pix": 4274.05,
+      "preco_antigo": null,
+      "loja": "Magalu (loja oficial)",
+      "obs": "Preço no Pix com o cupom que ativa na página do produto. Preço sujeito a alteração.",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_2X_987889-MLB120777494590_112026-F-playstation-5-edicao-digital-825gb-1-controle-branco-sony.webp",
+      "link": "https://meli.la/2vmGMeC",
+      "destaque": true
+    },
     {
       "titulo": "Placa de Vídeo Inno3D RTX 5060 Ti Twin X2 OC White 8GB GDDR7, DLSS 4",
       "categoria": "Placas de Vídeo",
